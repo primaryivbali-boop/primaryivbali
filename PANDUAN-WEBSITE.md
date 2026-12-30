@@ -1,6 +1,6 @@
 # Panduan tetap website Primary IV Bali
 
-Versi 3, 30 Desember 2026. Website dibuat dengan Next.js, bertema biru laut, dengan foto tenaga medis Asia. Menggantikan panduan versi 2. Baca file ini sebelum mengubah apa pun di primaryivbali.com. Kalau permintaan baru bertentangan dengan panduan ini, tanyakan dulu, ubah panduannya, lalu websitenya.
+Versi 4, 30 Desember 2026. Website dibuat dengan Next.js, bertema biru laut, dengan gambar kantong infus Primary IV Bali dan alur langsung ke WhatsApp. Menggantikan panduan versi 3. Baca file ini sebelum mengubah apa pun di primaryivbali.com. Kalau permintaan baru bertentangan dengan panduan ini, tanyakan dulu, ubah panduannya, lalu websitenya.
 
 ## 1. Ringkasan
 
@@ -21,37 +21,33 @@ Versi 3, 30 Desember 2026. Website dibuat dengan Next.js, bertema biru laut, den
 
 ## 3. Alur konversi (jangan diubah)
 
-1. Hero: apa layanannya, datang ke mana, tombol Book.
-2. Plan your visit: pilih keluhan, jumlah orang, area, dan jam malam. Perkiraan total langsung muncul.
-3. Atau pilih drip dari kartu.
-4. Satu ketukan ke WhatsApp. Pesan sudah berisi paket dan pilihan pengunjung.
+Tujuannya satu ketukan dari mana saja ke WhatsApp. **Tidak ada form, kalkulator, atau "Plan your visit"** (permintaan pemilik).
 
-Keluhan berat (demam tinggi, darah, nyeri hebat) tidak diberi tombol booking. Pengunjung diarahkan ke dokter atau rumah sakit.
+1. Hero: layanan, tombol Book, dan tiga kantong infus berharga. Mengetuk kantong langsung membuka WhatsApp.
+2. Kartu drip langsung di bawah hero: gambar, harga, tombol Book on WhatsApp. Tautan kecil ke halaman detail.
+3. Pesan WhatsApp sudah menyebut paket.
 
-Biaya malam dan Ubud dihitung satu kali per kunjungan, bukan per orang (menunggu konfirmasi pemilik).
-
-Tombol WhatsApp hijau selalu mengambang di kanan bawah, muncul setelah 2 detik atau scroll 300px. Sapaan kecil muncul setelah 8 detik dan tidak muncul lagi setelah ditutup.
+Di HP ada bar hijau "Book on WhatsApp" selebar layar yang selalu menempel di bawah. Di layar besar berupa tombol bulat di kanan bawah.
 
 ## 4. Urutan beranda (jangan diubah)
 
 1. Navbar: **selalu putih** supaya logo terbaca. Drips, How it works, Areas, FAQ, mata uang, Book
-2. Hero biru muda: judul di kiri, foto dokter di kanan (di HP di bawah judul)
-3. Baris kepercayaan
-4. Plan your visit
-5. Choose your drip: tiga kartu dengan foto
-6. Bali Belly: foto, daftar centang, harga
-7. Tiga langkah
-8. Dua kartu fitur
-9. Area layanan dengan peta interaktif
-10. Testimoni: **disembunyikan sampai ada ulasan asli**
-11. Empat jaminan
-12. FAQ
-13. Ajakan terakhir berlatar biru tua
-14. Footer
+2. Hero biru laut tua: judul dan tombol di kiri, tiga kantong infus di kanan (di HP di bawah judul)
+3. Choose your drip
+4. Baris kepercayaan
+5. Bali Belly: kantong besar, daftar centang, harga
+6. Tiga langkah
+7. Kartu villa
+8. Area layanan dengan peta interaktif
+9. Testimoni: **disembunyikan sampai ada ulasan asli**
+10. Empat jaminan
+11. FAQ
+12. Ajakan terakhir berlatar biru tua
+13. Footer
 
 ## 5. Gaya visual (jangan diubah)
 
-Aturan 60/30/10: putih dan biru sangat muda untuk latar, biru laut untuk identitas, koral **hanya untuk tombol booking**.
+Putih untuk latar, biru laut untuk identitas, hijau WhatsApp **hanya untuk tombol booking**.
 
 | Token | Hex | Untuk |
 |---|---|---|
@@ -59,10 +55,12 @@ Aturan 60/30/10: putih dan biru sangat muda untuk latar, biru laut untuk identit
 | muted | `#4F6577` | teks sekunder |
 | blue | `#0B6A94` | logo, tautan, pilihan aktif, ikon |
 | blue-deep | `#0A4A6B` | ajakan terakhir |
-| sky | `#E5F3F7` | latar hero |
+| sky | `#E5F3F7` | latar halaman dalam |
+| hero | gradasi `#06324A` ke `#0F8AA6` | hero beranda dan ajakan terakhir |
 | mist | `#F4F9FB` | section selang-seling |
 | sand | `#FDF6EE` | section hangat |
-| cta | `#C2462B` | tombol booking |
+| cta | `#25D366` dengan teks `#06250F` | tombol booking |
+| alert | `#C2462B` | titik peta dan peringatan |
 | peach | `#FDEBE4` | peringatan |
 | line | `#DBE8EE` | garis |
 
@@ -71,11 +69,12 @@ Aturan 60/30/10: putih dan biru sangat muda untuk latar, biru laut untuk identit
 - Radius: kartu 28px, tombol pil. Lebar isi 1180px. Ikon: Phosphor Light.
 - Gerak: halus dan singkat, berhenti kalau pengunjung memilih "reduce motion".
 
-### Foto orang
+### Gambar produk
 
-- Perawat atau dokter berwajah Asia Tenggara, berpakaian kerja, latar terang.
-- Saat ini foto stok Pexels (model Asia Tenggara, bukan orang Bali). Ganti dengan foto tim asli begitu ada.
-- Foto stok **tidak boleh** disebut sebagai staf kita. Footer menulis bahwa foto hanya ilustrasi. Hapus kalimat itu setelah semua foto asli.
+- **Tidak ada foto orang** (permintaan pemilik). Pakai gambar kantong infus buatan sendiri berlabel Primary IV Bali.
+- Warna cairan: Bali Belly toska, Immune Booster kuning, Hangover merah muda. Warna hanya pembeda, bukan warna obat asli. Footer menulis bahwa gambar ini ilustrasi.
+- Gambar dibuat oleh `web/art/bags.mjs`, lalu `web/art/webp.py` dan `web/art/share.mjs` (gambar saat tautan dibagikan).
+- Jangan memakai gambar, logo, atau nama klinik pesaing.
 
 ## 6. Paket dan harga
 
@@ -106,7 +105,6 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 ## 9. Yang masih ditunggu dari pemilik
 
-- Biaya malam dan Ubud: per kunjungan atau per orang
 - Konfirmasi: perawat terdaftar, dokter siaga, kunjungan malam, kuitansi asuransi, alat steril sekali pakai, durasi 45 sampai 60 menit
 - Nama dokter, nomor SIP, nama klinik atau badan usaha, jam buka, email, Instagram
 - Persetujuan isi halaman legal, terutama aturan pembatalan dan refund
@@ -120,6 +118,6 @@ Kode ada di folder `web/` (Next.js, diekspor menjadi HTML statis). Isi folder ut
 - Tulisan (FAQ, area, panduan, legal): `web/data/content.json`
 - Nomor WhatsApp: `web/lib/site.js`
 - Warna dan tata letak: `web/app/globals.css`
-- Foto: `web/public/images/` (pakai nama file baru saat mengganti, supaya tidak tertahan cache)
+- Gambar: `web/public/images/` (pakai nama file baru saat mengganti, supaya tidak tertahan cache)
 
 Lalu di `web/`: `npm install`, `npm run publish-site` (bangun dan salin ke folder utama), cek di 390px dan 1280px, buka pull request dan pratinjau (`npm run preview-file`). `main` langsung tayang, jadi gabungkan hanya setelah pemilik setuju.

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useId, useState } from "react";
 import { Money } from "./Currency";
-import { Btn, Img } from "./ui";
+import { Btn, Stage } from "./ui";
 import { dripMsg } from "@/lib/site";
 
 export default function DripCard({ d, photo = true }) {
@@ -18,8 +18,8 @@ export default function DripCard({ d, photo = true }) {
     e.currentTarget.parentNode.children[n].focus();
   };
   return (
-    <article className="drip rise">
-      {photo && <Link href={`/drips/${d.slug}/`} className={"pic " + d.tint} tabIndex={-1} aria-hidden="true"><Img n={d.image} alt={d.alt} sizes="(max-width:980px) 100vw, 370px" /></Link>}
+    <article className={"drip " + d.slug}>
+      {photo && <Stage d={d} loc="card-bag" />}
       <h3><Link href={`/drips/${d.slug}/`}>{d.name}</Link></h3>
       <p>{d.forWho}</p>
       {many && (
@@ -31,7 +31,8 @@ export default function DripCard({ d, photo = true }) {
         <div className="price"><Money v={v} /></div>
         <p className="small">{many ? v.full + " · " : ""}45–60 min, check included</p>
         <ul className="inside">{v.inside.map((x) => <li key={x}>{x}</li>)}</ul>
-        <Btn m={dripMsg(v)} loc="card" drip={v.id}>Book this drip</Btn>
+        <Btn m={dripMsg(v)} loc="card" drip={v.id}>Book on WhatsApp</Btn>
+        {photo && <Link className="more" href={`/drips/${d.slug}/`}>What’s in it and when to use it</Link>}
       </div>
     </article>
   );

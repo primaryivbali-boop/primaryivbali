@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ICONS from "@/data/icons.json";
-import { wa, msg, SITE } from "@/lib/site";
+import { wa, msg, dripMsg } from "@/lib/site";
 
 export const Icon = ({ n }) => <svg className="ic" viewBox="0 0 256 256" aria-hidden="true" dangerouslySetInnerHTML={{ __html: ICONS.icons[n] }} />;
 export const WaIcon = () => <svg className="wi" viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS.whatsapp} /></svg>;
@@ -9,11 +9,16 @@ export function Btn({ m, loc, children, className = "", drip = "" }) {
   return <a className={"btn " + className} href={wa(m)} target="_blank" rel="noopener" data-wa={loc} data-drip={drip}><WaIcon />{children}</a>;
 }
 
-const WIDTHS = { citrus: [600, 1200] };
 export function Img({ n, alt, sizes = "(max-width:980px) 100vw, 560px", eager = false }) {
   const base = process.env.ASSET_BASE ?? "/";
   return <img src={`${base}images/${n}-1200.webp`} srcSet={`${base}images/${n}-600.webp 600w, ${base}images/${n}-1200.webp 1200w`} sizes={sizes} alt={alt} loading={eager ? "eager" : "lazy"} />;
 }
+
+export const Stage = ({ d, loc, eager, sizes = "(max-width:980px) 60vw, 240px" }) => (
+  <a className={"stage " + d.tint} href={wa(d.variants.length === 1 ? dripMsg(d.variants[0]) : msg(`an ${d.name} drip`))} target="_blank" rel="noopener" data-wa={loc} data-drip={d.slug} aria-label={`Book the ${d.name} drip on WhatsApp`}>
+    <Img n={d.image} alt={d.alt} sizes={sizes} eager={eager} />
+  </a>
+);
 
 export const Faq = ({ qs }) => qs.map(([q, a]) => (
   <details className="q" key={q}><summary>{q}<Icon n="plus" /></summary><p dangerouslySetInnerHTML={{ __html: a }} /></details>

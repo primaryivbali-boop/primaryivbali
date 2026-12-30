@@ -1,6 +1,6 @@
 import DripCard from "@/components/DripCard";
 import { CurrencySwitch, Money } from "@/components/Currency";
-import { Btn, Img, Html, How, FaqSection, Final, PageHead } from "@/components/ui";
+import { Btn, Stage, Html, How, FaqSection, Final, PageHead } from "@/components/ui";
 import C from "@/data/content.json";
 import { drip, dripMsg, msg, NIGHT, UBUD } from "@/lib/site";
 
@@ -13,7 +13,7 @@ export default function Drip({ slug }) {
         <div className="row"><Btn m={m} loc="drip-hero" drip={slug}>Book on WhatsApp</Btn></div>
       </PageHead>
       <section className="sec"><div className="wrap stag">
-        <div className="ph"><Img n={p.pic} alt={p.alt} eager /></div>
+        <Stage d={d} loc="drip-bag" eager sizes="(max-width:980px) 60vw, 380px" />
         <div>
           <div className="phd"><CurrencySwitch /></div>
           <DripCard d={d} photo={false} />
