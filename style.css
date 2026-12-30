@@ -1,7 +1,10 @@
-@font-face{font-family:"Instrument Sans";src:url(/fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"General Sans";src:url(/fonts/general-sans-600.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Satoshi";src:url(/fonts/satoshi-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Satoshi";src:url(/fonts/satoshi-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Satoshi";src:url(/fonts/satoshi-700.woff2) format("woff2");font-weight:600 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(/fonts/instrument-serif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 :root{--ink:#13201e;--l9:#0d3532;--l7:#17504a;--glass:#9cc9bc;--glass5:#eaf3ef;--sand:#f6f1e9;--coral:#f8eae3;--shell:#fbfaf7;--clay:#c46f45;--line:#e4e0d8;--muted:#5e6b68;
---head:"General Sans","Instrument Sans",Arial,sans-serif;--body:Satoshi,"Instrument Sans",Arial,sans-serif;--serif:"Instrument Serif",Georgia,serif;--pad:clamp(20px,4vw,40px);--y:clamp(80px,10vw,150px)}
+--head:"General Sans",Arial,sans-serif;--body:Satoshi,Arial,sans-serif;--serif:"Instrument Serif",Georgia,serif;--pad:clamp(20px,4vw,40px);--y:clamp(80px,10vw,150px)}
 *{box-sizing:border-box}[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--shell);color:var(--ink);font:400 clamp(16px,.2vw + 15px,17px)/1.6 var(--body);overflow-x:clip}
@@ -32,7 +35,7 @@ ul,ol{margin:16px 0 0;padding-left:20px}li+li{margin-top:6px}
 .cur{display:inline-flex;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 28%,transparent);border-radius:999px;padding:3px}
 .cur button{border:0;background:none;color:inherit;border-radius:999px;min-height:34px;padding:0 11px;font:500 13px/1 var(--body);cursor:pointer}.cur button[aria-pressed=true]{background:var(--l9);color:#fff}.nav:not(.on) .cur button[aria-pressed=true]{background:#fff;color:var(--l9)}
 .burger{display:none;width:48px;height:48px;border:0;background:none;color:inherit;cursor:pointer;padding:0}.burger i{display:block;width:26px;height:1.5px;margin:8px auto;background:currentColor;transition:transform .2s}.burger[aria-expanded=true] i:first-child{transform:translateY(4.75px) rotate(45deg)}.burger[aria-expanded=true] i:last-child{transform:translateY(-4.75px) rotate(-45deg)}
-.sheet{position:fixed;inset:0;z-index:25;background:var(--l9);color:#fff;padding:110px var(--pad) 40px;overflow:auto}.sheet a{display:block;color:#fff;text-decoration:none;font:500 32px/1.2 var(--head);letter-spacing:-.02em;padding:13px 0}.sheet .cur{margin-top:26px}
+.sheet{position:fixed;inset:0;z-index:25;background:var(--l9);color:#fff;padding:110px var(--pad) 40px;overflow:auto}.sheet a{display:block;color:#fff;text-decoration:none;font:600 32px/1.2 var(--head);letter-spacing:-.02em;padding:13px 0}.sheet .cur{margin-top:26px}
 
 .sheet .cur button[aria-pressed=true]{background:#fff;color:var(--l9)}
 

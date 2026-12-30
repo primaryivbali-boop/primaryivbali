@@ -60,7 +60,7 @@ Tombol WhatsApp hijau selalu mengambang di kanan bawah, muncul setelah 2 detik a
 | line | `#E4E0D8` | garis pemisah |
 | muted | `#5E6B68` | teks sekunder |
 
-- Font: General Sans 600 (judul), Satoshi (isi), Instrument Serif Italic (satu frasa aksen per judul). Instrument Sans menjadi pengganti selama General Sans dan Satoshi belum bisa diunduh.
+- Font: General Sans 600 (judul), Satoshi (isi), Instrument Serif Italic (satu frasa aksen per judul).
 - Radius: kartu 28px, gambar 24px, tombol pil. Lebar isi 1180px.
 - Ikon: Phosphor Light saja.
 - Gerak: carousel dan marquee pelan, berhenti saat disentuh kursor. Foto kanan Bali Belly bergeser paling banyak 24px. Semua berhenti kalau pengunjung memilih "reduce motion".
