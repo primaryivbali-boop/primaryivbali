@@ -1,0 +1,49 @@
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0}
+.pg{container-type:inline-size;background:#fff;color:#1c1c1e;font:16px/1.65 Roboto,Arial,sans-serif}
+.pg *{box-sizing:border-box;min-width:0}
+.pg img{display:block;width:100%;object-fit:cover}
+.pg a{color:#14608f}.pg a:hover{color:#0c3f60}
+.pg h1,.pg h2,.pg h3{font-family:'Red Hat Display',Arial,sans-serif;font-weight:500;margin:0;line-height:1.18;text-wrap:balance}
+.pg h2{font-size:clamp(28px,3.2cqw,40px)}.pg h3{font-size:22px}.pg p{margin:12px 0 0}
+.pg .btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:48px;padding:10px 26px;border-radius:99px;background:#1672a8;color:#fff;text-decoration:none;font-weight:500;border:1.5px solid #1672a8;white-space:nowrap}
+.pg .btn:hover{background:#0f567f;color:#fff}
+.pg .btn.ghost{background:transparent;border-color:#fff}.pg .btn.ghost:hover{background:#ffffff22}
+.pg .btn.line{background:transparent;color:#14608f}.pg .btn.line:hover{background:#eef8ff}
+.pg .btn.white{background:#fff;border-color:#fff;color:#14608f}
+.pg .wrap{max-width:1180px;margin:0 auto}
+.pg .sec{padding:clamp(52px,7cqw,96px) clamp(18px,4cqw,48px)}
+.pg .mid{text-align:center;max-width:620px;margin:0 auto}
+.pg .top{background:#6dc2fc;color:#0b2233;text-align:center;font-size:14px;padding:9px 16px;line-height:1.45}
+.pg header{padding:16px clamp(18px,4cqw,48px);border-bottom:1px solid #eee}
+.pg .nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.pg .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#14608f;font:600 22px/1 'Red Hat Display',Arial,sans-serif;letter-spacing:.02em;white-space:nowrap}
+.pg nav{display:flex;gap:28px;font-size:15px}.pg nav a{color:#1c1c1e;text-decoration:none;padding:10px 0}
+.pg .hero{position:relative;min-height:600px;display:flex;align-items:center;color:#fff}
+.pg .hero>img{position:absolute;inset:0;height:100%;object-position:70% 50%}
+.pg .shade{position:absolute;inset:0;background:linear-gradient(90deg,#06243bd9 0%,#06243b99 45%,#06243b26 100%)}
+.pg .hero .wrap{position:relative;width:100%}
+.pg h1{font-size:clamp(38px,4.8cqw,62px);max-width:640px;margin-top:10px}
+.pg .hero p{max-width:500px;font-size:18px}
+.pg .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.pg .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px}
+.pg .card{background:#f2f9fe;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pg .card>img{height:250px}
+.pg .card .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.pg .card ul{margin:14px 0 22px;padding-left:20px}
+.pg .buy{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+.pg .price{font:600 20px 'Red Hat Display',Arial,sans-serif}
+.pg .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5cqw,72px);align-items:center}
+.pg .split img{border-radius:14px;height:440px}
+.pg .boxes{display:grid;gap:16px}
+.pg .box{background:#f2f9fe;border-radius:14px;padding:24px 28px}.pg .box p{margin-top:6px}
+.pg .band{background:#6dc2fc;color:#0b2233;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pg .band>img{height:100%;min-height:340px}
+.pg .band>div{padding:clamp(40px,6cqw,80px) clamp(18px,4cqw,56px);align-self:center}
+.pg details{border-bottom:1px solid #dde7ee;padding:18px 0}
+.pg summary{cursor:pointer;font:500 19px/1.4 'Red Hat Display',Arial,sans-serif}
+.pg footer{background:#10232f;color:#fff}.pg footer .grid{margin-top:0}.pg footer a{color:#fff}
+.pg .bar{display:none}
+.pg :focus-visible{outline:3px solid #0b2233;outline-offset:2px}
+@container (max-width:860px){.pg nav,.pg .nav .btn{display:none}.pg .grid,.pg .split,.pg .band{grid-template-columns:minmax(0,1fr)}.pg .split img{height:300px}.pg .band>img{height:260px;min-height:0}.pg .hero{min-height:580px;align-items:flex-end}.pg .shade{background:linear-gradient(0deg,#06243bf2 0%,#06243bbf 60%,#06243b40 100%)}.pg .hero .btn{width:100%}.pg .bar{display:block}}
