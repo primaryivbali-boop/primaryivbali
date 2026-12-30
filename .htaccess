@@ -1,0 +1,8 @@
+ErrorDocument 404 /404.html
+Options -Indexes
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType text/css "access plus 1 hour"
+</IfModule>
