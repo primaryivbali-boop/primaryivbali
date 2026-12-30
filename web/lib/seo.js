@@ -3,14 +3,14 @@ import { SITE, WHATSAPP, DRIPS, rp, AREA_LINKS } from "./site";
 export const meta = (path, title, description) => ({
   title, description,
   alternates: { canonical: path },
-  openGraph: { type: "website", siteName: "Primary IV Bali", title, description, url: path, images: ["/images/share-villa.jpg"] },
+  openGraph: { type: "website", siteName: "Primary IV Bali", title, description, url: path, images: ["/images/share-infus.jpg"] },
   twitter: { card: "summary_large_image" },
 });
 
 const prices = DRIPS.flatMap((d) => d.variants.map((v) => v.IDR));
 export const ORG = {
   "@type": ["MedicalBusiness", "LocalBusiness"], "@id": SITE + "/#business", name: "Primary IV Bali", url: SITE + "/",
-  image: SITE + "/images/share-villa.jpg", telephone: "+" + WHATSAPP,
+  image: SITE + "/images/share-infus.jpg", telephone: "+" + WHATSAPP,
   description: "IV drip home visits for travellers at villas and hotels in Bali.", currenciesAccepted: "IDR",
   priceRange: `${rp(Math.min(...prices))} to ${rp(Math.max(...prices))}`,
   address: { "@type": "PostalAddress", addressRegion: "Bali", addressCountry: "ID" },

@@ -21,7 +21,7 @@ export default function Footer() {
       <div className="end small">
         {CLINIC && DOCTOR && SIP && <p>{CLINIC}. Responsible doctor: {DOCTOR}, licence (SIP) {SIP}.</p>}
         <p>IV therapy is provided after a health screening and isn’t a substitute for emergency care. If you have chest pain, trouble breathing, blood in your stool or a high fever, call 118 or 119 or go to the nearest hospital. Individual results may vary.</p>
-        <p>Photos of people are stock images used for illustration. They are not our staff.</p>
+        <p>Drip bag pictures are illustrations.</p>
         <p>© 2026 Primary IV Bali</p>
       </div>
     </div></footer>

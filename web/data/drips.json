@@ -9,8 +9,8 @@
    "slug": "bali-belly",
    "name": "Bali Belly",
    "forWho": "For vomiting, diarrhoea and dehydration",
-   "image": "perawat-hijau",
-   "alt": "Illustrative photo of a nurse in green scrubs with a stethoscope",
+   "image": "infus-bali-belly",
+   "alt": "Primary IV Bali Bali Belly IV infusion bag, illustration",
    "tint": "t1",
    "variants": [
     {
@@ -34,8 +34,8 @@
    "slug": "immune-booster",
    "name": "Immune Booster",
    "forWho": "For long flights, late nights and the tail end of a cold",
-   "image": "citrus",
-   "alt": "A bowl of peeled mandarins",
+   "image": "infus-immune-booster",
+   "alt": "Primary IV Bali Immune Booster IV infusion bag, illustration",
    "tint": "t2",
    "variants": [
     {
@@ -87,8 +87,8 @@
    "slug": "hangover",
    "name": "Hangover Infusion",
    "forWho": "For headache, nausea and a dry mouth after a big night",
-   "image": "perawat-pria",
-   "alt": "Illustrative photo of a male nurse in navy scrubs",
+   "image": "infus-hangover",
+   "alt": "Primary IV Bali Hangover Infusion IV infusion bag, illustration",
    "tint": "t3",
    "variants": [
     {

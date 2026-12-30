@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/1334c6jttwxju.css","style"]
+:HL["/_next/static/chunks/2zsuragk3rqfd.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"refund","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"legal","h":96,"c":"$Q2"}]]
-0:{"b":"RJ29QSpuTUm485VrVgZMt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"nr2kqMBtOI0Ewvi1Cgomm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

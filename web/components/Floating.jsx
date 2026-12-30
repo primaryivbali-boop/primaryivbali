@@ -24,7 +24,7 @@ export default function Floating() {
   const close = () => { setTip(false); try { localStorage.setItem("tipClosed", "1"); } catch {} };
   return (
     <>
-      <a className={"wa" + (on ? " on" : "")} href={wa()} target="_blank" rel="noopener" data-wa="floating" aria-label="Chat with Primary IV Bali on WhatsApp"><WaIcon /><span>Chat with a nurse</span></a>
+      <a className={"wa" + (on ? " on" : "")} href={wa()} target="_blank" rel="noopener" data-wa="floating" aria-label="Chat with Primary IV Bali on WhatsApp"><WaIcon /><span>Book on WhatsApp</span></a>
       {tip && <div className="tip" role="status">Need a drip today?<button type="button" aria-label="Close" onClick={close}>×</button></div>}
     </>
   );
