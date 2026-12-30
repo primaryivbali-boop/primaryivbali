@@ -1,0 +1,19 @@
+{
+  "name": "primary-iv-bali",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "publish-site": "node publish.mjs",
+    "preview-file": "node preview/build.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

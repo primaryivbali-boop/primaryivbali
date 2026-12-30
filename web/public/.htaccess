@@ -1,0 +1,27 @@
+ErrorDocument 404 /404.html
+Options -Indexes
+# Source code and notes are in the repository but are not part of the website
+RedirectMatch 404 ^/web(/|$)
+RedirectMatch 404 \.md$
+RedirectMatch 301 ^/bali-belly-iv-drip/?$ /drips/bali-belly/
+RedirectMatch 301 ^/hangover-iv-drip/?$ /drips/hangover/
+RedirectMatch 301 ^/immune-booster-iv-drip/?$ /drips/immune-booster/
+RedirectMatch 301 ^/about/?$ /how-it-works/
+RedirectMatch 301 ^/prices/?$ /
+RedirectMatch 301 ^/contact/?$ /
+RedirectMatch 301 ^/areas/?$ /
+RedirectMatch 301 ^/privacy/?$ /legal/privacy/
+<IfModule mod_headers.c>
+# Pages are always rechecked, so visitors never mix an old page with new files
+<FilesMatch "\.(html|txt)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType image/webp "access plus 1 month"
+# Next.js puts a fingerprint in these file names, so they can be cached for long
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
