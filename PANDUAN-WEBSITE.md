@@ -1,99 +1,111 @@
 # Panduan tetap website Primary IV Bali
 
-Baca file ini sebelum mengubah apa pun di primaryivbali.com. Kalau permintaan baru bertentangan dengan panduan ini, tanyakan dulu, ubah panduannya, lalu ubah websitenya.
+Versi 2, 30 Desember 2026. Diadaptasi dari spesifikasi "Island Clinical" yang dikirim pemilik, dan menggantikan panduan versi 1. Baca file ini sebelum mengubah apa pun di primaryivbali.com. Kalau permintaan baru bertentangan dengan panduan ini, tanyakan dulu, ubah panduannya, lalu websitenya.
 
-- Acuan desain dan alur: https://freshtreatments.com.au (dipelajari 30 Desember 2026: beranda, IV infusion, hangover, hydration, Myers, vitamin C, special offers, about, contact; HP dan desktop)
-- Acuan paket dan harga: tautannya ada di `/mnt/project-files/site/SUMBER-HARGA.md`
-- Target: turis Australia di Bali yang sakit perut, dehidrasi, atau hangover, dan membuka website dari HP
-- Tujuan setiap halaman: pengunjung menekan **Book on WhatsApp**
+## 1. Ringkasan
 
-## 1. Alur konversi (jangan diubah)
-
-1. Datang dari Google atau ChatGPT.
-2. Hero: tahu layanan apa ini, datang ke mana, dan mulai harga berapa. Tombol Book langsung terlihat.
-3. Memilih drip dari kartu harga. Setiap kartu punya tombol Book sendiri.
-4. WhatsApp terbuka dengan pesan yang sudah menyebut nama paket, tinggal mengisi nama vila.
-
-Aturannya:
-- Hanya ada **satu ajakan utama** di seluruh website: "Book on WhatsApp". Tombol kedua hanya "See drips and prices".
-- Dari halaman mana pun, WhatsApp cukup **satu ketukan**. Tidak ada halaman perantara.
-- Di HP, tombol Book selalu menempel di bawah layar.
-- Harga dan isi paket tampil sebelum penjelasan panjang.
-- Jangan menaruh bagian yang mengalihkan orang sebelum menu harga. Peringatan "ke rumah sakit" tetap ada, tetapi letaknya di bawah menu harga.
-
-## 2. Urutan beranda (jangan diubah)
-
-| No | Bagian | Padanan di Fresh Treatments |
-|---|---|---|
-| 1 | Baris biru tipis di atas | Baris promo |
-| 2 | Header putih: logo, menu, tombol Book | Sama |
-| 3 | Hero foto penuh: kalimat kecil, H1, dua tombol, info harga di kanan | Hero "Feel Fresh Live Better" |
-| 4 | Tiga kartu foto tinggi, yang tengah lebih besar | Karusel treatment |
-| 5 | **Menu drip dan harga**: 5 kartu, kepala kartu berwarna, isi, harga, Book | Menu "IV Therapy & Infusions" |
-| 6 | Empat langkah dalam kartu bernomor | "Feel better in 5 simple steps" |
-| 7 | Latar pasir: teks kiri, foto kanan, dua tombol | "Your Journey" |
-| 8 | Why Primary IV Bali: kartu biru muda | "Why Fresh?" |
-| 9 | Pita biru: area layanan | Pita lokasi Brunswick |
-| 10 | Foto gelap dengan satu tombol | "Book a free consultation" |
-| 11 | FAQ: judul kiri, daftar kanan, pertanyaan pertama terbuka | Sama |
-| 12 | Footer biru langit | Sama |
-
-Bagian ulasan ("What Patients Are Saying") baru dipasang setelah ada ulasan Google asli. Jangan membuat ulasan, bintang, jumlah pasien, atau logo mitra.
-
-## 3. Urutan halaman treatment (jangan diubah)
-
-Hero foto di tengah dengan Book → teks dan foto dengan Book → menu harga, paket halaman ini paling atas → empat langkah → penjelasan (accordion) → foto gelap dengan Book → FAQ → kapan harus ke rumah sakit → pita area → footer.
-
-## 4. Gaya visual (jangan diubah)
-
-| Unsur | Aturan |
+| Item | Detail |
 |---|---|
-| Biru utama | `#6dc2fc` untuk tombol, pita, footer |
-| Teks di atas biru | `#0d2b3e`, bukan putih, supaya terbaca |
-| Teks utama | `#1c1c1e`; teks isi `#55585c` |
-| Latar | putih, biru muda `#eff8fc`, pasir `#f4f2f0` |
-| Warna kepala kartu | Bali Belly biru `#e3f4fe`, Hangover ungu `#f0ebfb`, Immune hijau `#e6f5ec` |
-| Judul | Roboto 400: H1 56px, H2 36px, H3 24px (HP: 38 / 28 / 21) |
-| Tombol, menu, logo | Red Hat Display 500, 16px |
-| Tombol | bentuk pil, radius 30px, tinggi 58px |
-| Kartu dan foto | radius 12 sampai 16px, tanpa bayangan |
-| Lebar isi | 1280px |
+| Brand | Primary IV Bali |
+| Layanan | IV drip panggilan ke villa, hotel, atau rumah di Bali |
+| Target utama | Turis asing, terutama Australia, dan ekspat yang sedang sakit perut, hangover, atau kelelahan |
+| Tujuan | Pengunjung booking lewat WhatsApp dalam waktu kurang dari 60 detik |
+| Bahasa website | Inggris. Bahasa Indonesia di fase 2 |
+| Nomor WhatsApp | **Belum ada.** Nomor di spesifikasi awal bukan milik pemilik dan tidak boleh dipakai |
 
-Tidak dipakai: gradasi warna-warni, emoji, animasi masuk, ikon hiasan, dan foto buatan AI.
+## 2. Keputusan pemilik yang mengikat
 
-## 5. Paket dan harga (jangan diubah tanpa izin pemilik)
+- Paket, isi, dan harga mengikuti sumber harga pemilik (`/mnt/project-files/site/SUMBER-HARGA.md`), bukan tabel harga di spesifikasi awal.
+- GERD Relief tidak ditampilkan karena tidak ada di sumber harga itu.
+- Versi baru hanya tayang setelah pemilik menyetujui pratinjaunya.
 
-| Nama di website | Harga | Kira-kira | Isi |
-|---|---|---|---|
-| Bali Belly | Rp 1,940,000 | A$160 | Normal saline, B-complex, nausea and stomach support, take-home care jika disarankan dokter |
-| Hangover Infusion | Rp 1,700,000 | A$140 | Lactated Ringer's, vitamin C, B-complex, minerals, nausea and stomach support |
-| Standard Immune-Booster | Rp 950,000 | A$80 | Normal saline, vitamin C, B-complex |
-| Core Immune-Booster IV | Rp 1,800,000 | A$150 | Normal saline, vitamin C, B-complex, vitamin A, D, E |
-| Prime Immune-Booster IV | Rp 2,140,000 | A$180 | Isi Core, oral zinc, take-home care jika disarankan dokter |
+## 3. Alur konversi (jangan diubah)
 
-- Tambahan malam (22.00 sampai 06.00): Rp 300,000
-- Tambahan area Ubud: Rp 150,000
-- Termasuk di semua paket: pemeriksaan medis, perawat terdaftar, dokter siaga, tindak lanjut lewat WhatsApp, kuitansi rinci
+1. Hero: apa layanannya, datang ke mana, tombol Book.
+2. Pilih drip dari kartu, lihat isi dan harga dalam mata uang sendiri.
+3. Satu ketukan ke WhatsApp. Pesan sudah menyebut paket, lalu Location, Number of people, Preferred time.
 
-Yang diambil dari sumber harga hanya nama paket, isi, dan harga. Klaim bisnis mereka (waktu tiba, jumlah pasien, ulasan, klinik) tidak dipakai.
+Tombol WhatsApp hijau selalu mengambang di kanan bawah, muncul setelah 2 detik atau scroll 300px. Sapaan kecil muncul setelah 8 detik dan tidak muncul lagi setelah ditutup.
 
-## 6. Tulisan di website
+## 4. Urutan beranda (jangan diubah)
 
-- Bahasa Inggris Australia, kalimat pendek, langsung ke manfaat.
-- Tidak menjanjikan sembuh, dan tidak menyebut drip mencegah penyakit.
-- Fakta medis diambil dari Better Health Channel, healthdirect, atau Smartraveller, dengan tautan sumber.
-- Setiap halaman punya satu H1, title dan description sendiri, harga dalam teks, serta data terstruktur (Service, Offer, FAQPage). Ini yang dibaca Google dan ChatGPT.
+1. Navbar: transparan di atas hero, jadi terang setelah scroll 80px. Drips, How it works, Areas, FAQ, mata uang, Book
+2. Hero hijau tua, judul di tengah, tulisan PRIMARY samar di belakang
+3. Carousel kartu drip yang masuk setengah ke hero
+4. Marquee kepercayaan
+5. Bali Belly: dua foto bertingkat, daftar centang, harga
+6. Choose your drip: harga semua paket, tab Standard / Core / Prime, pilihan mata uang
+7. Tiga langkah dengan angka besar
+8. Dua kartu fitur horizontal
+9. Area layanan dengan peta garis
+10. Testimoni: **disembunyikan sampai ada ulasan asli**
+11. Empat jaminan dalam grid garis tipis
+12. FAQ
+13. Ajakan terakhir berlatar hijau tua
+14. Footer
 
-## 7. Data yang masih ditunggu dari pemilik
+## 5. Gaya visual (jangan diubah)
 
-- Nomor WhatsApp (tanpa ini tombol Book belum berfungsi)
-- Nama dokter, nomor SIP, nama klinik, jam buka
-- Konfirmasi layanan di bagian 5 ("Termasuk di semua paket")
+| Token | Hex | Untuk |
+|---|---|---|
+| ink | `#13201E` | teks |
+| lagoon-900 | `#0D3532` | hero, tombol utama |
+| lagoon-700 | `#17504A` | hover, ikon |
+| seaglass | `#9CC9BC` | kata aksen dan tombol di latar gelap |
+| seaglass-50 | `#EAF3EF` | kartu 1 |
+| sand-50 | `#F6F1E9` | kartu 2, section selang-seling |
+| coral-50 | `#F8EAE3` | kartu 3, peringatan |
+| shell | `#FBFAF7` | latar halaman |
+| clay | `#C46F45` | satu-satunya aksen hangat, dipakai hemat |
+| line | `#E4E0D8` | garis pemisah |
+| muted | `#5E6B68` | teks sekunder |
 
-Selama nomor WhatsApp kosong, semua halaman memakai `noindex`.
+- Font: General Sans 600 (judul), Satoshi (isi), Instrument Serif Italic (satu frasa aksen per judul). Instrument Sans menjadi pengganti selama General Sans dan Satoshi belum bisa diunduh.
+- Radius: kartu 28px, gambar 24px, tombol pil. Lebar isi 1180px.
+- Ikon: Phosphor Light saja.
+- Gerak: carousel dan marquee pelan, berhenti saat disentuh kursor. Foto kanan Bali Belly bergeser paling banyak 24px. Semua berhenti kalau pengunjung memilih "reduce motion".
 
-## 8. Cara mengubah website
+Dilarang: gradien, glassmorphism, efek glow, emoji sebagai ikon, bayangan tebal, tiga kartu ikon sejajar yang berulang, dekorasi palem atau pura, dan headline klise seperti "Elevate your wellness".
 
-1. Ubah `build.py` dan `style.css` di `/mnt/project-files/site/source/`, jangan mengubah HTML langsung.
-2. Bangun ulang, jalankan `check.py`, lalu lihat hasilnya di ukuran HP 390px dan desktop 1280px.
-3. Kirim ke cabang terpisah dan buka pull request. **`main` langsung tayang di primaryivbali.com**, jadi gabungkan hanya setelah pemilik menyetujui pratinjaunya.
+## 6. Paket dan harga
+
+Satu sumber: `drips.json`. IDR adalah harga resmi, mata uang lain perkiraan.
+
+| Paket | IDR | USD | AUD | EUR | Isi |
+|---|---|---|---|---|---|
+| Bali Belly | 1.940.000 | 110 | 160 | 100 | Normal saline, B-complex, nausea and stomach support, take-home care jika disarankan dokter |
+| Standard Immune-Booster | 950.000 | 55 | 80 | 50 | Normal saline, vitamin C, B-complex |
+| Core Immune-Booster IV | 1.800.000 | 100 | 145 | 95 | Standard ditambah vitamin A, D, E |
+| Prime Immune-Booster IV | 2.140.000 | 120 | 175 | 110 | Core ditambah oral zinc, take-home care jika disarankan dokter |
+| Hangover Infusion | 1.700.000 | 95 | 140 | 90 | Lactated Ringer's, vitamin C, B-complex, minerals, nausea and stomach support |
+
+Tambahan: malam (22.00 sampai 06.00) Rp 300.000, area Ubud Rp 150.000.
+
+Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diingat di browser mereka.
+
+## 7. Halaman
+
+`/`, `/drips/bali-belly/`, `/drips/immune-booster/`, `/drips/hangover/`, `/how-it-works/`, `/faq/`, `/legal/terms/`, `/legal/privacy/`, `/legal/medical-consent/`, `/legal/refund/`, ditambah halaman `/areas/…` dan `/guides/…` untuk SEO. Alamat versi lama dialihkan lewat `.htaccess`.
+
+## 8. Tulisan dan klaim
+
+- Kalimat pendek dan konkret. Pakai "may help" atau "supports", bukan "cures", "guaranteed", atau "instant".
+- Jangan mengarang jumlah tamu, ulasan, rating, izin, waktu tiba, atau "paling populer".
+- Fakta medis dari Better Health Channel, healthdirect, atau Smartraveller, dengan tautan.
+- Setiap halaman punya title, description, dan data terstruktur sendiri untuk Google dan ChatGPT.
+
+## 9. Yang masih ditunggu dari pemilik
+
+- Nomor WhatsApp milik sendiri. Selama kosong, semua halaman `noindex`
+- Konfirmasi: perawat terdaftar, dokter siaga, kunjungan malam, kuitansi asuransi, alat steril sekali pakai, durasi 45 sampai 60 menit
+- Nama dokter, nomor SIP, nama klinik atau badan usaha, jam buka, email, Instagram
+- Persetujuan isi halaman legal, terutama aturan pembatalan dan refund
+- Foto asli, ulasan asli, dan waktu tiba rata-rata
+
+## 10. Cara mengubah
+
+1. Ubah file di `/mnt/project-files/site/source/` (`build.py`, `drips.json`, `style.css`, `site.js`), jangan mengubah HTML langsung.
+2. Bangun ulang, jalankan `check.py`, lihat di 390px dan 1280px.
+3. Buka pull request dan pratinjau. `main` langsung tayang, jadi gabungkan hanya setelah pemilik setuju.
+
+Website dibuat sebagai HTML statis, bukan Next.js, karena Hostinger memasang isi repo apa adanya. Tampilan dan perilakunya mengikuti spesifikasi.
