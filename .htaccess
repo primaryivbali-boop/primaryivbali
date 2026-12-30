@@ -1,6 +1,14 @@
 ErrorDocument 404 /404.html
 Options -Indexes
 RedirectMatch 404 \.md$
+RedirectMatch 301 ^/bali-belly-iv-drip/?$ /drips/bali-belly/
+RedirectMatch 301 ^/hangover-iv-drip/?$ /drips/hangover/
+RedirectMatch 301 ^/immune-booster-iv-drip/?$ /drips/immune-booster/
+RedirectMatch 301 ^/about/?$ /how-it-works/
+RedirectMatch 301 ^/prices/?$ /
+RedirectMatch 301 ^/contact/?$ /
+RedirectMatch 301 ^/areas/?$ /
+RedirectMatch 301 ^/privacy/?$ /legal/privacy/
 <IfModule mod_expires.c>
 ExpiresActive On
 ExpiresByType font/woff2 "access plus 1 year"

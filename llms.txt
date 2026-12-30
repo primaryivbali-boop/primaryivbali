@@ -1,32 +1,32 @@
 # Primary IV Bali
 
-> Mobile IV drips for travellers in Bali. A registered nurse visits villas and hotels in Canggu, Seminyak, Kuta, Legian, Uluwatu, Jimbaran, Nusa Dua, Sanur and Ubud. Bookings are made on WhatsApp.
+> IV drip home visits for travellers in Bali. A registered nurse visits villas, hotels and homes in Canggu, Seminyak, Kuta, Legian, Jimbaran, Uluwatu, Nusa Dua, Sanur and Ubud. Bookings are made on WhatsApp.
 
 ## Prices (per person, visit included)
-- Bali Belly: Rp 1,940,000 (about A$160). Normal saline, B-complex vitamins, nausea and stomach support, plus take-home care if the doctor advises it.
-- Hangover Infusion: Rp 1,700,000 (about A$140). Lactated Ringer's, vitamin C, B-complex, minerals, and nausea and stomach support.
-- Standard Immune-Booster: Rp 950,000 (about A$80). Normal saline, vitamin C and B-complex.
-- Core Immune-Booster IV: Rp 1,800,000 (about A$150). Normal saline, vitamin C, B-complex, and vitamins A, D and E.
-- Prime Immune-Booster IV: Rp 2,140,000 (about A$180). Everything in Core, plus oral zinc and take-home care if the doctor advises it.
-- Night visits, 10 pm to 6 am: + Rp 300,000
-- Travel to the Ubud area: + Rp 150,000
+- Bali Belly: Rp 1.940.000 (about US$110, A$160). Normal saline, B-complex vitamins, Nausea and stomach support, Take-home care, if the doctor advises it
+- Standard Immune-Booster: Rp 950.000 (about US$55, A$80). Normal saline, Vitamin C, B-complex vitamins
+- Core Immune-Booster IV: Rp 1.800.000 (about US$100, A$145). Normal saline, Vitamin C, B-complex vitamins, Vitamins A, D and E
+- Prime Immune-Booster IV: Rp 2.140.000 (about US$120, A$175). Everything in Core, Oral zinc, Take-home care, if the doctor advises it
+- Hangover Infusion: Rp 1.700.000 (about US$95, A$140). Lactated Ringer's, Vitamin C, B-complex vitamins, Minerals, Nausea and stomach support
+- Visits from 10 pm to 6 am: + Rp 300.000
+- Travel to the Ubud area: + Rp 150.000
 
 ## Pages
 - https://primaryivbali.com/
-- https://primaryivbali.com/bali-belly-iv-drip/
-- https://primaryivbali.com/hangover-iv-drip/
-- https://primaryivbali.com/immune-booster-iv-drip/
-- https://primaryivbali.com/prices/
-- https://primaryivbali.com/areas/
+- https://primaryivbali.com/drips/bali-belly/
+- https://primaryivbali.com/drips/immune-booster/
+- https://primaryivbali.com/drips/hangover/
+- https://primaryivbali.com/how-it-works/
+- https://primaryivbali.com/faq/
 - https://primaryivbali.com/areas/canggu/
 - https://primaryivbali.com/areas/seminyak-kuta-legian/
 - https://primaryivbali.com/areas/uluwatu-jimbaran/
 - https://primaryivbali.com/areas/nusa-dua-sanur/
 - https://primaryivbali.com/areas/ubud/
-- https://primaryivbali.com/faq/
 - https://primaryivbali.com/guides/
 - https://primaryivbali.com/guides/bali-belly/
 - https://primaryivbali.com/guides/travel-insurance-bali-belly/
-- https://primaryivbali.com/about/
-- https://primaryivbali.com/contact/
-- https://primaryivbali.com/privacy/
+- https://primaryivbali.com/legal/terms/
+- https://primaryivbali.com/legal/privacy/
+- https://primaryivbali.com/legal/medical-consent/
+- https://primaryivbali.com/legal/refund/
