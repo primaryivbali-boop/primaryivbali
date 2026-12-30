@@ -11,7 +11,7 @@ Versi 2, 30 Desember 2026. Diadaptasi dari spesifikasi "Island Clinical" yang di
 | Target utama | Turis asing, terutama Australia, dan ekspat yang sedang sakit perut, hangover, atau kelelahan |
 | Tujuan | Pengunjung booking lewat WhatsApp dalam waktu kurang dari 60 detik |
 | Bahasa website | Inggris. Bahasa Indonesia di fase 2 |
-| Nomor WhatsApp | **Belum ada.** Nomor di spesifikasi awal bukan milik pemilik dan tidak boleh dipakai |
+| Nomor WhatsApp | **+62 819 9355 2159** (0819-9355-2159). Nomor di spesifikasi awal bukan milik pemilik dan tidak boleh dipakai |
 
 ## 2. Keputusan pemilik yang mengikat
 
@@ -96,7 +96,6 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 ## 9. Yang masih ditunggu dari pemilik
 
-- Nomor WhatsApp milik sendiri. Selama kosong, semua halaman `noindex`
 - Konfirmasi: perawat terdaftar, dokter siaga, kunjungan malam, kuitansi asuransi, alat steril sekali pakai, durasi 45 sampai 60 menit
 - Nama dokter, nomor SIP, nama klinik atau badan usaha, jam buka, email, Instagram
 - Persetujuan isi halaman legal, terutama aturan pembatalan dan refund
