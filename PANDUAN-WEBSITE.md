@@ -1,6 +1,6 @@
 # Panduan tetap website Primary IV Bali
 
-Versi 2, 30 Desember 2026. Diadaptasi dari spesifikasi "Island Clinical" yang dikirim pemilik, dan menggantikan panduan versi 1. Baca file ini sebelum mengubah apa pun di primaryivbali.com. Kalau permintaan baru bertentangan dengan panduan ini, tanyakan dulu, ubah panduannya, lalu websitenya.
+Versi 3, 30 Desember 2026. Website dibuat dengan Next.js, bertema biru laut, dengan foto tenaga medis Asia. Menggantikan panduan versi 2. Baca file ini sebelum mengubah apa pun di primaryivbali.com. Kalau permintaan baru bertentangan dengan panduan ini, tanyakan dulu, ubah panduannya, lalu websitenya.
 
 ## 1. Ringkasan
 
@@ -22,50 +22,60 @@ Versi 2, 30 Desember 2026. Diadaptasi dari spesifikasi "Island Clinical" yang di
 ## 3. Alur konversi (jangan diubah)
 
 1. Hero: apa layanannya, datang ke mana, tombol Book.
-2. Pilih drip dari kartu, lihat isi dan harga dalam mata uang sendiri.
-3. Satu ketukan ke WhatsApp. Pesan sudah menyebut paket, lalu Location, Number of people, Preferred time.
+2. Plan your visit: pilih keluhan, jumlah orang, area, dan jam malam. Perkiraan total langsung muncul.
+3. Atau pilih drip dari kartu.
+4. Satu ketukan ke WhatsApp. Pesan sudah berisi paket dan pilihan pengunjung.
+
+Keluhan berat (demam tinggi, darah, nyeri hebat) tidak diberi tombol booking. Pengunjung diarahkan ke dokter atau rumah sakit.
+
+Biaya malam dan Ubud dihitung satu kali per kunjungan, bukan per orang (menunggu konfirmasi pemilik).
 
 Tombol WhatsApp hijau selalu mengambang di kanan bawah, muncul setelah 2 detik atau scroll 300px. Sapaan kecil muncul setelah 8 detik dan tidak muncul lagi setelah ditutup.
 
 ## 4. Urutan beranda (jangan diubah)
 
-1. Navbar: transparan di atas hero, jadi terang setelah scroll 80px. Drips, How it works, Areas, FAQ, mata uang, Book
-2. Hero hijau tua, judul di tengah, tulisan PRIMARY samar di belakang
-3. Carousel kartu drip yang masuk setengah ke hero
-4. Marquee kepercayaan
-5. Bali Belly: dua foto bertingkat, daftar centang, harga
-6. Choose your drip: harga semua paket, tab Standard / Core / Prime, pilihan mata uang
-7. Tiga langkah dengan angka besar
-8. Dua kartu fitur horizontal
-9. Area layanan dengan peta garis
+1. Navbar: **selalu putih** supaya logo terbaca. Drips, How it works, Areas, FAQ, mata uang, Book
+2. Hero biru muda: judul di kiri, foto dokter di kanan (di HP di bawah judul)
+3. Baris kepercayaan
+4. Plan your visit
+5. Choose your drip: tiga kartu dengan foto
+6. Bali Belly: foto, daftar centang, harga
+7. Tiga langkah
+8. Dua kartu fitur
+9. Area layanan dengan peta interaktif
 10. Testimoni: **disembunyikan sampai ada ulasan asli**
-11. Empat jaminan dalam grid garis tipis
+11. Empat jaminan
 12. FAQ
-13. Ajakan terakhir berlatar hijau tua
+13. Ajakan terakhir berlatar biru tua
 14. Footer
 
 ## 5. Gaya visual (jangan diubah)
 
+Aturan 60/30/10: putih dan biru sangat muda untuk latar, biru laut untuk identitas, koral **hanya untuk tombol booking**.
+
 | Token | Hex | Untuk |
 |---|---|---|
-| ink | `#13201E` | teks |
-| lagoon-900 | `#0D3532` | hero, tombol utama |
-| lagoon-700 | `#17504A` | hover, ikon |
-| seaglass | `#9CC9BC` | kata aksen dan tombol di latar gelap |
-| seaglass-50 | `#EAF3EF` | kartu 1 |
-| sand-50 | `#F6F1E9` | kartu 2, section selang-seling |
-| coral-50 | `#F8EAE3` | kartu 3, peringatan |
-| shell | `#FBFAF7` | latar halaman |
-| clay | `#C46F45` | satu-satunya aksen hangat, dipakai hemat |
-| line | `#E4E0D8` | garis pemisah |
-| muted | `#5E6B68` | teks sekunder |
+| ink | `#102A3C` | teks |
+| muted | `#4F6577` | teks sekunder |
+| blue | `#0B6A94` | logo, tautan, pilihan aktif, ikon |
+| blue-deep | `#0A4A6B` | ajakan terakhir |
+| sky | `#E5F3F7` | latar hero |
+| mist | `#F4F9FB` | section selang-seling |
+| sand | `#FDF6EE` | section hangat |
+| cta | `#C2462B` | tombol booking |
+| peach | `#FDEBE4` | peringatan |
+| line | `#DBE8EE` | garis |
 
+- Warna teks dan tombol harus lolos kontras 4,5:1.
 - Font: General Sans 600 (judul), Satoshi (isi), Instrument Serif Italic (satu frasa aksen per judul).
-- Radius: kartu 28px, gambar 24px, tombol pil. Lebar isi 1180px.
-- Ikon: Phosphor Light saja.
-- Gerak: carousel dan marquee pelan, berhenti saat disentuh kursor. Foto kanan Bali Belly bergeser paling banyak 24px. Semua berhenti kalau pengunjung memilih "reduce motion".
+- Radius: kartu 28px, tombol pil. Lebar isi 1180px. Ikon: Phosphor Light.
+- Gerak: halus dan singkat, berhenti kalau pengunjung memilih "reduce motion".
 
-Dilarang: gradien, glassmorphism, efek glow, emoji sebagai ikon, bayangan tebal, tiga kartu ikon sejajar yang berulang, dekorasi palem atau pura, dan headline klise seperti "Elevate your wellness".
+### Foto orang
+
+- Perawat atau dokter berwajah Asia Tenggara, berpakaian kerja, latar terang.
+- Saat ini foto stok Pexels (model Asia Tenggara, bukan orang Bali). Ganti dengan foto tim asli begitu ada.
+- Foto stok **tidak boleh** disebut sebagai staf kita. Footer menulis bahwa foto hanya ilustrasi. Hapus kalimat itu setelah semua foto asli.
 
 ## 6. Paket dan harga
 
@@ -96,6 +106,7 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 ## 9. Yang masih ditunggu dari pemilik
 
+- Biaya malam dan Ubud: per kunjungan atau per orang
 - Konfirmasi: perawat terdaftar, dokter siaga, kunjungan malam, kuitansi asuransi, alat steril sekali pakai, durasi 45 sampai 60 menit
 - Nama dokter, nomor SIP, nama klinik atau badan usaha, jam buka, email, Instagram
 - Persetujuan isi halaman legal, terutama aturan pembatalan dan refund
@@ -103,8 +114,12 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 ## 10. Cara mengubah
 
-1. Ubah file di `/mnt/project-files/site/source/` (`build.py`, `drips.json`, `style.css`, `site.js`), jangan mengubah HTML langsung.
-2. Bangun ulang, jalankan `check.py`, lihat di 390px dan 1280px.
-3. Buka pull request dan pratinjau. `main` langsung tayang, jadi gabungkan hanya setelah pemilik setuju.
+Kode ada di folder `web/` (Next.js, diekspor menjadi HTML statis). Isi folder utama repo adalah hasil bangunnya, jadi **jangan mengubah HTML langsung**.
 
-Website dibuat sebagai HTML statis, bukan Next.js, karena Hostinger memasang isi repo apa adanya. Tampilan dan perilakunya mengikuti spesifikasi.
+- Harga dan paket: `web/data/drips.json`
+- Tulisan (FAQ, area, panduan, legal): `web/data/content.json`
+- Nomor WhatsApp: `web/lib/site.js`
+- Warna dan tata letak: `web/app/globals.css`
+- Foto: `web/public/images/` (pakai nama file baru saat mengganti, supaya tidak tertahan cache)
+
+Lalu di `web/`: `npm install`, `npm run publish-site` (bangun dan salin ke folder utama), cek di 390px dan 1280px, buka pull request dan pratinjau (`npm run preview-file`). `main` langsung tayang, jadi gabungkan hanya setelah pemilik setuju.

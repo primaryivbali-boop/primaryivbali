@@ -1,0 +1,113 @@
+{
+ "note": "The only source of prices on the site.",
+ "extras": {
+  "night": 300000,
+  "ubud": 150000
+ },
+ "drips": [
+  {
+   "slug": "bali-belly",
+   "name": "Bali Belly",
+   "forWho": "For vomiting, diarrhoea and dehydration",
+   "image": "perawat-hijau",
+   "alt": "Illustrative photo of a nurse in green scrubs with a stethoscope",
+   "tint": "t1",
+   "variants": [
+    {
+     "id": "belly",
+     "label": "Bali Belly",
+     "full": "Bali Belly",
+     "IDR": 1940000,
+     "USD": 110,
+     "AUD": 160,
+     "EUR": 100,
+     "inside": [
+      "Normal saline",
+      "B-complex vitamins",
+      "Nausea and stomach support",
+      "Take-home care, if the doctor advises it"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "immune-booster",
+   "name": "Immune Booster",
+   "forWho": "For long flights, late nights and the tail end of a cold",
+   "image": "citrus",
+   "alt": "A bowl of peeled mandarins",
+   "tint": "t2",
+   "variants": [
+    {
+     "id": "standard",
+     "label": "Standard",
+     "full": "Standard Immune-Booster",
+     "IDR": 950000,
+     "USD": 55,
+     "AUD": 80,
+     "EUR": 50,
+     "inside": [
+      "Normal saline",
+      "Vitamin C",
+      "B-complex vitamins"
+     ]
+    },
+    {
+     "id": "core",
+     "label": "Core",
+     "full": "Core Immune-Booster IV",
+     "IDR": 1800000,
+     "USD": 100,
+     "AUD": 145,
+     "EUR": 95,
+     "inside": [
+      "Normal saline",
+      "Vitamin C",
+      "B-complex vitamins",
+      "Vitamins A, D and E"
+     ]
+    },
+    {
+     "id": "prime",
+     "label": "Prime",
+     "full": "Prime Immune-Booster IV",
+     "IDR": 2140000,
+     "USD": 120,
+     "AUD": 175,
+     "EUR": 110,
+     "inside": [
+      "Everything in Core",
+      "Oral zinc",
+      "Take-home care, if the doctor advises it"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "hangover",
+   "name": "Hangover Infusion",
+   "forWho": "For headache, nausea and a dry mouth after a big night",
+   "image": "perawat-pria",
+   "alt": "Illustrative photo of a male nurse in navy scrubs",
+   "tint": "t3",
+   "variants": [
+    {
+     "id": "hangover",
+     "label": "Hangover",
+     "full": "Hangover Infusion",
+     "IDR": 1700000,
+     "USD": 95,
+     "AUD": 140,
+     "EUR": 90,
+     "inside": [
+      "Lactated Ringer’s",
+      "Vitamin C",
+      "B-complex vitamins",
+      "Minerals",
+      "Nausea and stomach support"
+     ]
+    }
+   ]
+  }
+ ]
+}
