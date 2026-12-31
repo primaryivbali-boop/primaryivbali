@@ -105,12 +105,14 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 - Kotak merah "Go to a hospital instead" **dihapus atas permintaan pemilik**. Jangan dipasang lagi. Peringatan singkat di footer, peringatan metanol (Hangover), dan catatan demam atau dengue (Immune Booster) tetap ada.
 
+- FAQ beranda dan halaman `/faq/` memakai **tujuh pertanyaan dari pemilik, kata per kata** (`faq` di `web/data/content.json`). Jangan diubah tanpa permintaan. Waktu tiba "sekitar 45 menit di area selatan" berasal dari pemilik.
+
 ## 9. Yang masih ditunggu dari pemilik
 
 - Konfirmasi: perawat terdaftar, dokter siaga, kunjungan malam, kuitansi asuransi, alat steril sekali pakai, durasi 45 sampai 60 menit
 - Nama dokter, nomor SIP, nama klinik atau badan usaha, jam buka, email, Instagram
 - Persetujuan isi halaman legal, terutama aturan pembatalan dan refund
-- Foto asli, ulasan asli, dan waktu tiba rata-rata
+- Foto asli dan ulasan asli
 
 ## 10. Cara mengubah
 
