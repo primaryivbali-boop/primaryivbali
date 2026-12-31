@@ -103,6 +103,8 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 - Fakta medis dari Better Health Channel, healthdirect, atau Smartraveller, dengan tautan.
 - Setiap halaman punya title, description, dan data terstruktur sendiri untuk Google dan ChatGPT.
 
+- Kotak merah "Go to a hospital instead" **dihapus atas permintaan pemilik**. Jangan dipasang lagi. Peringatan singkat di footer, peringatan metanol (Hangover), dan catatan demam atau dengue (Immune Booster) tetap ada.
+
 ## 9. Yang masih ditunggu dari pemilik
 
 - Konfirmasi: perawat terdaftar, dokter siaga, kunjungan malam, kuitansi asuransi, alat steril sekali pakai, durasi 45 sampai 60 menit
