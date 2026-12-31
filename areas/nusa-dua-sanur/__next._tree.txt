@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/37z0wc63fminc.css","style"]
+:HL["/_next/static/chunks/22gkbpphi91jj.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"nusa-dua-sanur","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"areas","h":96,"c":"$Q2"}]]
-0:{"b":"HqpO3LatE6Mnwxw9ikZa_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"j-mb6oTzP3jqBu0zswSjQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
