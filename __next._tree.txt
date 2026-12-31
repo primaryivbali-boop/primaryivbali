@@ -1,7 +1,14 @@
-:HL["/_next/static/chunks/3w0vunoy9e9sf.css","style"]
+:HL["/_next/static/chunks/37z0wc63fminc.css","style"]
 :HC["/",""]
 :HL["/images/infus-immune-booster-1200.webp","image",{"imageSrcSet":"/images/infus-immune-booster-600.webp 600w, /images/infus-immune-booster-1200.webp 1200w","imageSizes":"(max-width:980px) 34vw, 230px"}]
 :HL["/images/infus-bali-belly-1200.webp","image",{"imageSrcSet":"/images/infus-bali-belly-600.webp 600w, /images/infus-bali-belly-1200.webp 1200w","imageSizes":"(max-width:980px) 34vw, 230px"}]
 :HL["/images/infus-hangover-1200.webp","image",{"imageSrcSet":"/images/infus-hangover-600.webp 600w, /images/infus-hangover-1200.webp 1200w","imageSizes":"(max-width:980px) 34vw, 230px"}]
+:HL["/images/pasien/pasien-01.webp","image"]
+:HL["/images/pasien/pasien-02.webp","image"]
+:HL["/images/pasien/pasien-03.webp","image"]
+:HL["/images/pasien/pasien-04.webp","image"]
+:HL["/images/pasien/pasien-05.webp","image"]
+:HL["/images/pasien/pasien-06.webp","image"]
+:HL["/images/pasien/pasien-07.webp","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"7S7tuejaz4bB_PV8RNMO7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5Fzdc3McMwxJtnW-8F_-C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

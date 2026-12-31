@@ -1,5 +1,6 @@
 import Areas from "@/components/Areas";
 import DripCard from "@/components/DripCard";
+import Gallery from "@/components/Gallery";
 import { CurrencySwitch, Money } from "@/components/Currency";
 import { Btn, Icon, Img, Stage, How, FaqSection, Final } from "@/components/ui";
 import C from "@/data/content.json";
@@ -14,10 +15,11 @@ export const Extras = () => (
     <p className="small">Prices are per person and include the nurse’s visit. Paid in rupiah. Other currencies are approximate.</p>
   </div>
 );
-export const Pricing = ({ title = <>Choose your <em>drip</em></> }) => (
+export const Pricing = ({ title = <>Choose your <em>drip</em></>, children }) => (
   <section className="sec" id="drips"><div className="wrap">
     <div className="phd"><h2>{title}</h2><CurrencySwitch /></div>
     <div className="grid">{DRIPS.map((d) => <DripCard key={d.slug} d={d} />)}</div>
+    {children}
     <Extras />
   </div></section>
 );
@@ -44,7 +46,7 @@ export default function Home() {
           ))}
         </div>
       </div></section>
-      <Pricing />
+      <Pricing><Gallery /></Pricing>
       <ul className="trust">{TRUST.map(([i, t]) => <li key={t}><Icon n={i} />{t}</li>)}</ul>
       <section className="sec sand"><div className="wrap belly">
         <Stage d={bellyDrip} loc="belly-bag" sizes="(max-width:980px) 60vw, 360px" />
