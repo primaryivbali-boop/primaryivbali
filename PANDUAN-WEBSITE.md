@@ -105,7 +105,7 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 - Kotak merah "Go to a hospital instead" **dihapus atas permintaan pemilik**. Jangan dipasang lagi. Peringatan singkat di footer, peringatan metanol (Hangover), dan catatan demam atau dengue (Immune Booster) tetap ada.
 
-- FAQ beranda dan halaman `/faq/` memakai **empat pertanyaan dari pemilik, kata per kata** (`faq` di `web/data/content.json`). Jangan diubah tanpa permintaan. Waktu tiba "sekitar 45 menit di area selatan" berasal dari pemilik.
+- FAQ beranda dan halaman `/faq/` memakai **tujuh pertanyaan dari pemilik, kata per kata** (`faq` di `web/data/content.json`). Jangan diubah tanpa permintaan. Waktu tiba "sekitar 45 menit di area selatan" berasal dari pemilik.
 
 ## 9. Yang masih ditunggu dari pemilik
 
