@@ -32,7 +32,7 @@ export default function Home() {
       <section className="hero"><div className="wrap">
         <div className="copy">
           <h1>Fast IV Drip, <em>More Bali</em></h1>
-          <p className="sub">A registered nurse brings your drip to your villa, hotel or home. One message and we confirm the price and arrival time.</p>
+          <p className="sub">Registered doctors and nurses, at your door.</p>
           <div className="row"><Btn m={msg()} loc="hero" className="big">Book on WhatsApp</Btn><a className="txt" href="#drips">See prices</a></div>
           <ul className="ticks">{["Health check before every drip", "Doctor on call for every visit", "Total confirmed before we come"].map((t) => <li key={t}><Icon n="check" />{t}</li>)}</ul>
         </div>
