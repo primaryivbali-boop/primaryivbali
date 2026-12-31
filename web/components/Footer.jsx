@@ -10,6 +10,7 @@ export default function Footer() {
       <div className="top">
         <div>
           <Logo />
+          <p>Klinik Pratama Irba is a clinic registered under the laws of Indonesia with registration number 12122400627040002.</p>
           <p>IV drips for travellers, at your villa, hotel or home in Bali.</p>
           <a className="pill" href={wa()} target="_blank" rel="noopener" data-wa="footer">WhatsApp {PHONE}</a>
           {HOURS && <p>{HOURS}</p>}
