@@ -25,7 +25,7 @@ export default function Drip({ slug }) {
       </div></section>
       <How />
       <FaqSection qs={p.faq} />
-      <section className="sec flush"><Html className="wrap" html={p.warn} /></section>
+      {p.warn && <section className="sec flush"><Html className="wrap" html={p.warn} /></section>}
       <Final m={m} />
     </>
   );

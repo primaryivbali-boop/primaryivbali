@@ -1,6 +1,5 @@
 import Areas from "@/components/Areas";
-import { Btn, Html, How, Final, PageHead } from "@/components/ui";
-import C from "@/data/content.json";
+import { Btn, How, Final, PageHead } from "@/components/ui";
 import { msg } from "@/lib/site";
 
 export default function HowItWorks() {
@@ -14,7 +13,6 @@ export default function HowItWorks() {
           <ul><li>Take small sips if you can.</li><li>Have your allergies and medication written down.</li><li>Tell reception or your villa host that a nurse is coming.</li></ul>
           <h2>When we’ll say no</h2>
           <p>We won’t set up a drip if the check suggests you need a hospital, or if extra fluid could harm you. We’ll tell you why and where to go.</p>
-          <Html html={C.warn} />
           <h2>What to ask any IV service</h2>
           <ul><li>Is the nurse registered, and which doctor is on call?</li><li>Are the needle, line and bag sterile and opened in front of me?</li><li>What exactly is in the bag?</li><li>What’s the total, including travel?</li></ul>
           <p>Ask us the same questions.</p>
