@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/1fjqzueocdvdp.css","style"]
+:HL["/_next/static/chunks/37z0wc63fminc.css","style"]
 :HC["/",""]
 :HL["/images/infus-bali-belly-1200.webp","image",{"imageSrcSet":"/images/infus-bali-belly-600.webp 600w, /images/infus-bali-belly-1200.webp 1200w","imageSizes":"(max-width:980px) 60vw, 380px"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"bali-belly","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"drips","h":96,"c":"$Q2"}]]
-0:{"b":"9LPajYKnftINsbMuDVCYs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hCYNgNxKMAzebk5J35umU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

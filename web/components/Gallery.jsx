@@ -12,7 +12,7 @@ export default function Gallery() {
       <div className="reel" tabIndex={0} role="region" aria-label="Photos of patients treated with care">
         <ul style={{ animationDuration: `${half.length * 5}s` }}>
           {[...half, ...half].map((p, i) => (
-            <li key={i} aria-hidden={i >= PHOTOS.length || undefined}><img src={`${base}images/pasien/${p.file}`} alt={i < PHOTOS.length ? p.alt : ""} loading="lazy" /></li>
+            <li key={i} aria-hidden={i >= PHOTOS.length || undefined}><img src={`${base}images/pasien/${p.file}`} alt={i < PHOTOS.length ? p.alt : ""} /></li>
           ))}
         </ul>
       </div>

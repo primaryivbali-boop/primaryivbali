@@ -145,7 +145,7 @@ footer .end{margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}
 .gallery{margin-top:52px}.gallery h3{text-align:center;font-size:clamp(1.6rem,2vw + 1rem,2.4rem)}
 .reel{margin:24px calc(var(--pad) * -1) 0;overflow:hidden}
 .reel ul{display:flex;width:max-content;list-style:none;margin:0;padding:0;animation:reel linear infinite}
-.reel li{margin:0;padding-right:16px}.reel img{width:clamp(200px,24vw,260px);aspect-ratio:4/5;border-radius:22px}
+.reel li{margin:0;padding-right:16px}.reel img{width:clamp(200px,24vw,260px);aspect-ratio:2/3;object-fit:cover;border-radius:22px}
 .reel:hover ul,.reel:focus ul,.reel:active ul{animation-play-state:paused}
 @keyframes reel{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.reel{overflow-x:auto}.reel ul{animation:none}.reel li[aria-hidden]{display:none}}

@@ -12,7 +12,7 @@ photos = json.loads((web / "data/patients.json").read_text())
 for f in files:
     im = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
     name = f"pasien-{len(photos) + 1:02d}.webp"
-    ImageOps.fit(im, (600, 750), Image.LANCZOS, centering=(0.5, 0.4)).save(out / name, quality=80, method=6)
-    photos.append({"file": name, "alt": "A patient during a Primary IV Bali visit"})
+    ImageOps.fit(im, (600, 900), Image.LANCZOS).save(out / name, quality=80, method=6)
+    photos.append({"file": name, "alt": "IV drip during a Primary IV Bali visit"})
 (web / "data/patients.json").write_text(json.dumps(photos, indent=1) + "\n")
 print(len(photos), "photos in the gallery")
