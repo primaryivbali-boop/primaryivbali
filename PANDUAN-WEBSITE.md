@@ -125,3 +125,12 @@ Kode ada di folder `web/` (Next.js, diekspor menjadi HTML statis). Isi folder ut
 - Gambar: `web/public/images/` (pakai nama file baru saat mengganti, supaya tidak tertahan cache)
 
 Lalu di `web/`: `npm install`, `npm run publish-site` (bangun dan salin ke folder utama), cek di 390px dan 1280px, buka pull request dan pratinjau (`npm run preview-file`). `main` langsung tayang, jadi gabungkan hanya setelah pemilik setuju.
+
+## Galeri "Patients Treated with Care"
+
+- Letak: beranda, bagian harga, di bawah kartu drip dan di atas tarif kunjungan malam serta ongkos Ubud.
+- Foto bergeser otomatis ke samping, berhenti saat disentuh atau diarahkan kursor.
+- Galeri baru muncul kalau sudah ada foto. Ini pengecualian dari aturan "tanpa foto orang": hanya foto pasien Primary IV Bali sendiri yang sudah setuju ditampilkan.
+- Jangan memakai foto usaha lain (termasuk dari Google Maps), foto stok, atau gambar AI sebagai pasien.
+- Jangan menulis jumlah pasien yang tidak bisa dibuktikan.
+- Menambah foto: `python3 art/pasien.py FOLDER_FOTO` di folder `web/`, lalu `node publish.mjs`. Skrip ini memotong foto dan membuang data lokasi GPS.

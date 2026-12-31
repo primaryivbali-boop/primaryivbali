@@ -142,6 +142,14 @@ footer .end{margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}
 .wa span{color:#06250f}.wa.on{opacity:1;transform:none;pointer-events:auto}.wa .wi{width:28px;height:28px}.wa span{max-width:0;overflow:hidden;white-space:nowrap;font-weight:600;transition:max-width .25s,margin .25s}.wa:hover{color:#fff}.wa:hover span,.wa:focus-visible span{max-width:170px;margin-left:10px}
 .tip{position:fixed;right:90px;bottom:calc(27px + env(safe-area-inset-bottom));z-index:24;background:#fff;border:1px solid var(--line);border-radius:16px;padding:5px 5px 5px 16px;font-size:15px;display:flex;align-items:center;gap:4px;box-shadow:0 12px 32px -16px #0a4a6b59}.tip button{width:36px;height:36px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--muted)}
 
+.gallery{margin-top:52px}.gallery h3{text-align:center;font-size:clamp(1.6rem,2vw + 1rem,2.4rem)}
+.reel{margin:24px calc(var(--pad) * -1) 0;overflow:hidden}
+.reel ul{display:flex;width:max-content;list-style:none;margin:0;padding:0;animation:reel linear infinite}
+.reel li{margin:0;padding-right:16px}.reel img{width:clamp(200px,24vw,260px);aspect-ratio:4/5;border-radius:22px}
+.reel:hover ul,.reel:focus ul,.reel:active ul{animation-play-state:paused}
+@keyframes reel{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.reel{overflow-x:auto}.reel ul{animation:none}.reel li[aria-hidden]{display:none}}
+
 /* Sections ease in while scrolling, only where the browser can do it without scripts */
 @supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}@keyframes rise{from{opacity:.2;transform:translateY(28px)}}}}
 
