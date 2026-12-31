@@ -93,110 +93,6 @@
    "+62 361 2091 030"
   ]
  },
- "faqGroups": [
-  [
-   "Booking",
-   [
-    [
-     "How do I book?",
-     "Message us on WhatsApp with your symptoms, your hotel or villa name and how many people need help. We reply with the price and an arrival time."
-    ],
-    [
-     "Which areas do you visit?",
-     "Canggu, Seminyak, Kuta, Legian, Uluwatu, Jimbaran, Nusa Dua, Sanur and Ubud. See <a href=\"/#areas\">all areas</a>."
-    ],
-    [
-     "Can more than one person be treated in a visit?",
-     "Yes. Tell us how many when you book, so the nurse brings enough supplies. The price is per person."
-    ],
-    [
-     "How long does a visit take?",
-     "About 45 to 60 minutes for one person, including the check."
-    ]
-   ]
-  ],
-  [
-   "Prices and insurance",
-   [
-    [
-     "What does it cost?",
-     "From Rp 950,000 to Rp 2,140,000, depending on the drip. That includes the check and the nurse’s visit. See the <a href=\"/#drips\">price list</a>."
-    ],
-    [
-     "Are there extra charges?",
-     "Two. Visits between 10 pm and 6 am add Rp 300,000, and travel to the Ubud area adds Rp 150,000."
-    ],
-    [
-     "Can I claim on travel insurance?",
-     "It depends on your policy and excess. We give you an itemised receipt. Read our <a href=\"/guides/travel-insurance-bali-belly/\">insurance guide</a> before you claim."
-    ]
-   ]
-  ],
-  [
-   "Safety",
-   [
-    [
-     "Is an IV drip safe?",
-     "It’s a common medical procedure, but it isn’t risk-free. You might get a bruise or some soreness, and less often an infection or allergic reaction. That’s why we check your history first and the nurse stays with you."
-    ],
-    [
-     "Who shouldn’t have a drip?",
-     "Some people with heart failure, kidney disease or very high blood pressure shouldn’t have extra fluids. Tell us about any condition, allergy, medication or pregnancy when you book."
-    ],
-    [
-     "Can children have a drip?",
-     "Children get dehydrated quickly and need a doctor in person. Take a sick child to a hospital rather than booking a home drip."
-    ],
-    [
-     "How do I know the equipment is clean?",
-     "Needles, lines and bags should be sterile and single-use. Ask the nurse to open them in front of you."
-    ]
-   ]
-  ],
-  [
-   "Bali Belly",
-   [
-    [
-     "What causes it?",
-     "Usually food or water carrying bacteria, a virus or a parasite."
-    ],
-    [
-     "How long does it last?",
-     "Around four days for most people, according to Victoria’s Better Health Channel."
-    ],
-    [
-     "When should I go to hospital?",
-     "Go for blood in your stool or vomit, a high fever, severe stomach pain, confusion, fainting, or if you’ve almost stopped passing urine."
-    ]
-   ]
-  ]
- ],
- "homeFaq": [
-  [
-   "Is an IV drip safe? Who shouldn’t have one?",
-   "It’s a common procedure, but it isn’t risk-free. Some people with heart failure, kidney disease or very high blood pressure shouldn’t have extra fluids. We check your history first, so tell us about any condition, allergy, medication or pregnancy."
-  ],
-  [
-   "Who comes to my villa?",
-   "A registered nurse, with a doctor on call. You can ask for the nurse’s name and licence number before the visit."
-  ],
-  [
-   "How long does a session take?",
-   "Most take 45–60 minutes, including the check beforehand."
-  ],
-  [
-   "Can I book for a group?",
-   "Yes. Tell us how many people when you message, so the nurse brings enough supplies. The price is per person."
-  ],
-  [
-   "Will I get a receipt for travel insurance?",
-   "Yes, an itemised one. Cover depends on your policy and excess. Our <a href=\"/guides/travel-insurance-bali-belly/\">insurance guide</a> explains what to ask."
-  ],
-  [
-   "What if I need to cancel?",
-   "Message us as early as you can. We confirm the cancellation terms with you before the booking is final."
-  ]
- ],
  "dripPages": {
   "bali-belly": {
    "title": "Bali Belly IV Drip: Price and What’s In It | Primary IV Bali",
@@ -394,5 +290,23 @@
    "desc": "How to cancel or change an IV drip visit with Primary IV Bali.",
    "body": "<h2>Changing or cancelling</h2><p>Message us on WhatsApp as early as you can. We confirm any cancellation charge with you before your booking is final, so you know it in advance.</p><h2>If a drip isn’t right for you</h2><p>If the nurse decides after the check that you shouldn’t have the drip, we’ll explain why and what, if anything, you need to pay.</p><h2>If something went wrong</h2><p>Tell us on WhatsApp what happened, with your name and the date of the visit, and we’ll look into it.</p>"
   }
+ ],
+ "faq": [
+  [
+   "Is IV drip therapy safe in Bali?",
+   "Yes, when it is done by licensed medical staff. Our doctor reviews each case after a screening. Drips are prepared with sterile single-use equipment and given by a registered nurse under a doctor’s supervision."
+  ],
+  [
+   "How quickly can a nurse arrive at my villa or hotel?",
+   "Usually within about 45 minutes in the southern areas. Ubud and farther areas can take longer depending on traffic. We confirm an arrival time when you book."
+  ],
+  [
+   "Do I need to see a doctor before booking?",
+   "No separate appointment is needed. We screen you by WhatsApp and again on arrival, and our doctor approves the treatment before the drip starts."
+  ],
+  [
+   "What areas in Bali do you cover?",
+   "Seminyak, Canggu, Ubud, Uluwatu, Nusa Dua, Kuta, Sanur, Jimbaran, Petitenget, Legian and more. Send us your location and we’ll confirm."
+  ]
  ]
 }

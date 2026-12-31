@@ -65,7 +65,7 @@ export default function Home() {
       <section className="sec"><div className="wrap guar">
         <div><Icon n="seal-check" />Registered nurses</div><div><Icon n="van" />Visit included in the price</div><div><Icon n="stethoscope" />Doctor on call</div><div><Icon n="currency-circle-dollar" />Total confirmed before we come</div>
       </div></section>
-      <FaqSection qs={C.homeFaq} />
+      <FaqSection qs={C.faq} />
       <Final />
     </>
   );
