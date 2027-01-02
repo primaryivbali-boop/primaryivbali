@@ -14,7 +14,7 @@ export default function Footer() {
           <a className="pill" href={wa()} target="_blank" rel="noopener" data-wa="footer">WhatsApp {PHONE}</a>
           {HOURS && <><h2 className="hours">Operation Hours</h2><p>{HOURS}</p></>}
         </div>
-        <Col title="Drips" items={[...DRIPS.map((d) => [`/drips/${d.slug}/`, d.name]), ["/#drips", "Prices"]]} />
+        <Col title="Drips" items={[...DRIPS.map((d) => [`/drips/${d.slug}/`, d.name]), ["/mobile-iv-drip-bali/", "Mobile IV drip"], ["/bali-belly-doctor-nurse/", "Bali Belly doctor and nurse"], ["/#drips", "Prices"]]} />
         <Col title="Help" items={[["/how-it-works/", "How it works"], ["/#areas", "Areas"], ["/faq/", "FAQ"], [CONTACT, "WhatsApp number"], ["/guides/", "Guides"]]} />
         <Col title="Legal" items={[["/legal/terms/", "Terms"], ["/legal/privacy/", "Privacy"], ["/legal/medical-consent/", "Medical consent"], ["/legal/refund/", "Cancellations and refunds"]]} />
       </div>

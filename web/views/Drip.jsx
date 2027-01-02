@@ -23,6 +23,7 @@ export default function Drip({ slug }) {
       <section className="sec mist"><div className="wrap"><h2>What each part <em>does</em></h2>
         <dl className="defs">{p.defs.map(([a, b]) => <div key={a}><dt>{a}</dt><dd dangerouslySetInnerHTML={{ __html: b }} /></div>)}</dl>
       </div></section>
+      {p.more && <section className="sec"><div className="wrap"><Html className="prose" html={p.more} /></div></section>}
       <How />
       <FaqSection qs={p.faq} />
       {p.warn && <section className="sec flush"><Html className="wrap" html={p.warn} /></section>}

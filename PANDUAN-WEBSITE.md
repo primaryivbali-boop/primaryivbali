@@ -96,7 +96,7 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 ## 7. Halaman
 
-`/`, `/drips/bali-belly/`, `/drips/immune-booster/`, `/drips/hangover/`, `/bali-iv-drip-whatsapp/` (nomor, jam, area; dibuat untuk pencarian ChatGPT), `/how-it-works/`, `/faq/`, `/legal/terms/`, `/legal/privacy/`, `/legal/medical-consent/`, `/legal/refund/`, ditambah halaman `/areas/…` dan `/guides/…` untuk SEO. Alamat versi lama dialihkan lewat `.htaccess`.
+`/`, `/drips/bali-belly/`, `/drips/immune-booster/`, `/drips/hangover/`, `/bali-iv-drip-whatsapp/` (nomor, jam, area; dibuat untuk pencarian ChatGPT), `/mobile-iv-drip-bali/`, `/bali-belly-doctor-nurse/`, `/how-it-works/`, `/faq/`, `/legal/terms/`, `/legal/privacy/`, `/legal/medical-consent/`, `/legal/refund/`, ditambah halaman `/areas/…` dan `/guides/…` untuk SEO. Alamat versi lama dialihkan lewat `.htaccess`.
 
 ## 8. Tulisan dan klaim
 
@@ -142,3 +142,23 @@ Lalu di `web/`: `npm install`, `npm run publish-site` (bangun dan salin ke folde
 - Tulisan "PRIMARY" dengan huruf I biasa, lalu "IV BALI" kecil di sampingnya. Jangan mengganti huruf I dengan bentuk tetesan atau gambar lain (permintaan pemilik).
 - Logo yang sama dipakai di header, footer, dan label gambar kantong drip (`web/art/bags.mjs`).
 - Kalau gambar diubah, beri nama file baru (misalnya akhiran `-v3`) agar HP pengunjung tidak menampilkan gambar lama dari cache.
+
+## Halaman SEO (kata kunci dari pemilik)
+
+Satu halaman untuk satu maksud pencarian, bukan satu halaman per kata kunci (Google menganggap itu spam).
+
+| Maksud pencarian | Halaman |
+|---|---|
+| mobile iv drip, iv infusion, iv hydration, near me | `/mobile-iv-drip-bali/` |
+| bali belly doctor, nurse, home care | `/bali-belly-doctor-nurse/` |
+| bali belly iv, drip, treatment | `/drips/bali-belly/` |
+| hangover drip, iv, at home, near me | `/drips/hangover/` |
+| vitamin drip, immune booster | `/drips/immune-booster/` |
+| iv drip canggu, seminyak, uluwatu, ubud | `/areas/…` |
+| cara mengobati bali belly | `/guides/bali-belly/` |
+| obat, antibiotik, diare | `/guides/bali-belly-medicine/` |
+| gejala, kapan ke dokter | `/guides/bali-belly-when-to-see-a-doctor/` |
+
+- Pemilik meminta frasa **"IV Drips Come to your Villa"** di halaman SEO, sebagai pengganti "bali belly homecare". Jangan pakai nama "Bali Belly Homecare". Judul beranda tidak ikut diubah.
+- Jangan menulis janji sembuh ("cure"). Panduan medis selalu menyebut sumbernya.
+- Halaman `/mobile-iv-drip-bali/` dan `/bali-belly-doctor-nurse/`: `web/data/landing.js`. Harga di sana mengikuti `drips.json` otomatis.
