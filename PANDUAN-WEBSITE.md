@@ -32,7 +32,7 @@ Di HP ada bar hijau "Book on WhatsApp" selebar layar di bawah; di beranda bar in
 ## 4. Urutan beranda (jangan diubah)
 
 1. Navbar: **selalu putih** supaya logo terbaca. Drips, How it works, Areas, FAQ, mata uang, Book
-2. Hero terang: teks dan dua tombol di kiri, foto di kanan dengan kartu tiga fakta di bagian bawahnya. Di HP urutannya judul (satu baris), kalimat, dua tombol bersebelahan, foto, tiga fakta. **Foto harus tampil utuh di layar pertama HP, tidak boleh terpotong** (permintaan pemilik), jadi jangan beri potongan `object-fit` pada foto itu
+2. Hero terang: teks, dua tombol, dan kotak tiga fakta di kiri, foto utuh di kanan (tidak tertutup apa pun). Kotak fakta: tiga kolom sejajar, masing-masing ikon, angka, dan label **satu baris**; catatan lokasi dan lalu lintas ditaruh di baris bawah kotak. Di HP urutannya judul (satu baris), kalimat, dua tombol bersebelahan, foto, tiga fakta. **Foto harus tampil utuh di layar pertama HP, tidak boleh terpotong** (permintaan pemilik), jadi jangan beri potongan `object-fit` pada foto itu
 3. Choose your drip
 4. Baris kepercayaan
 5. Bali Belly: kantong besar, daftar centang, harga

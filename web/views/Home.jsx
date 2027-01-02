@@ -8,7 +8,7 @@ import C from "@/data/content.json";
 import { DRIPS, drip, dripMsg, NIGHT, UBUD } from "@/lib/site";
 
 const BASE = process.env.ASSET_BASE ?? "/";
-const FACTS = [["24 Hours", "Monday to Sunday"], ["Professional", "Doctors & nurses"], ["30 min", "Arrival, based on your location and traffic"]];
+const FACTS = [["clock", "24 Hours", "Every day"], ["stethoscope", "Professional", "Doctors & nurses"], ["van", "30 min", "Arrival"]];
 const TRUST = [["house-line", "A nurse at your door"], ["stethoscope", "Doctor on call"], ["package", "Sterile, single-use kits"], ["receipt", "Receipt for your insurer"], ["currency-circle-dollar", "Clear pricing"]];
 
 export const Extras = () => (
@@ -39,7 +39,10 @@ export default function Home() {
         </div>
         <div className="shot">
           <img src={`${BASE}images/hero-villa-v1-748.webp`} srcSet={`${BASE}images/hero-villa-v1-480.webp 480w, ${BASE}images/hero-villa-v1-748.webp 748w`} sizes="(max-width:980px) 92vw, 500px" width="748" height="935" alt="Guests relaxing on a villa sofa in Bali while their IV drips run" fetchPriority="high" />
-          <ul className="facts">{FACTS.map(([a, b]) => <li key={a}><strong>{a}</strong>{b}</li>)}</ul>
+        </div>
+        <div className="facts">
+          <ul>{FACTS.map(([i, a, b]) => <li key={a}><Icon n={i} /><strong>{a}</strong><span>{b}</span></li>)}</ul>
+          <p>Arrival time is based on your location and traffic.</p>
         </div>
       </div></section>
       <Pricing><Gallery /></Pricing>
