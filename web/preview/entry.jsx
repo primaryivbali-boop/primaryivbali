@@ -12,6 +12,8 @@ import Area from "@/views/Area";
 import { GuideList, Guide } from "@/views/Guides";
 import Legal from "@/views/Legal";
 import NotFound from "@/views/NotFound";
+import Landing from "@/views/Landing";
+import { landing } from "@/data/landing";
 
 function view(path) {
   const [, a, b] = path.split("/");
@@ -23,6 +25,7 @@ function view(path) {
   if (a === "how-it-works") return <HowItWorks />;
   if (a === "faq") return <FaqPage />;
   if (a === "bali-iv-drip-whatsapp") return <Contact />;
+  if (landing(a)) return <Landing slug={a} />;
   return <NotFound />;
 }
 

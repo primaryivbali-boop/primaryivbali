@@ -13,7 +13,8 @@
     "Tell your villa manager or security a nurse is coming.",
     "If your lane only fits scooters, say so, so we can plan for it."
    ],
-   "local": "Afternoon traffic on the Berawa and Batu Bolong roads is slow, and the shortcut between them often jams. If you start feeling sick at lunch, message us then rather than waiting for sunset."
+   "local": "Afternoon traffic on the Berawa and Batu Bolong roads is slow, and the shortcut between them often jams. If you start feeling sick at lunch, message us then rather than waiting for sunset.",
+   "more": "<h2>Bali Belly and hangover drips in Canggu</h2><p>If your stomach has turned after a warung crawl or a beach club day, stay in the villa. The <a href=\"/drips/bali-belly/\">Bali Belly IV drip</a> comes to you in Canggu, Berawa or Pererenan. After a long night on Batu Bolong, ask for the <a href=\"/drips/hangover/\">hangover drip</a> when you wake up.</p>"
   },
   {
    "slug": "seminyak-kuta-legian",
@@ -28,7 +29,8 @@
     "Ask reception to let the nurse straight up.",
     "Sharing a room? Tell us if more than one of you is sick, so we bring enough supplies."
    ],
-   "local": "Several streets here are one-way and get blocked in the evening. If you’ve been out in Seminyak or Legian and wake up rough, a morning visit is the easiest one to get to you."
+   "local": "Several streets here are one-way and get blocked in the evening. If you’ve been out in Seminyak or Legian and wake up rough, a morning visit is the easiest one to get to you.",
+   "more": "<h2>Bali Belly and hangover drips in Seminyak and Kuta</h2><p>In a hotel room with a bathroom you can’t leave? The nurse brings the <a href=\"/drips/bali-belly/\">Bali Belly IV drip</a> to your door. The morning after Seminyak or Legian nightlife, the <a href=\"/drips/hangover/\">hangover drip</a> saves you a walk to anywhere.</p>"
   },
   {
    "slug": "uluwatu-jimbaran",
@@ -43,7 +45,8 @@
     "Tell us if there are stairs down to your room.",
     "Ask your host to meet the nurse at the car park if the path isn’t marked."
    ],
-   "local": "There’s one main road up to Uluwatu and it backs up around sunset. Pharmacies are further apart here too, so pick up rehydration sachets early if someone in your group is unwell."
+   "local": "There’s one main road up to Uluwatu and it backs up around sunset. Pharmacies are further apart here too, so pick up rehydration sachets early if someone in your group is unwell.",
+   "more": "<h2>Bali Belly and hangover drips in Uluwatu</h2><p>Cliff stays and stairs make a clinic trip hard when you’re sick. Send a pin for the car park and the nurse brings the <a href=\"/drips/bali-belly/\">Bali Belly IV drip</a> or the <a href=\"/drips/hangover/\">hangover drip</a> down to your room in Uluwatu, Bingin or Jimbaran.</p>"
   },
   {
    "slug": "nusa-dua-sanur",
@@ -58,7 +61,8 @@
     "In Sanur, tell us which side of the bypass you’re on.",
     "Travelling with older parents? Message us early, because dehydration affects them faster."
    ],
-   "local": "Catching the fast boat from Sanur to Nusa Penida or the Gilis? Get checked before you go. Medical care on the islands is limited, and a rough crossing won’t help."
+   "local": "Catching the fast boat from Sanur to Nusa Penida or the Gilis? Get checked before you go. Medical care on the islands is limited, and a rough crossing won’t help.",
+   "more": "<h2>Bali Belly and hangover drips in Nusa Dua and Sanur</h2><p>Travelling as a family or a group, and one of the adults is down? The <a href=\"/drips/bali-belly/\">Bali Belly IV drip</a> or <a href=\"/drips/hangover/\">hangover drip</a> comes to your resort or villa, so nobody has to pack everyone into a taxi. Drips are for adults 18 and over.</p>"
   },
   {
    "slug": "ubud",
@@ -73,7 +77,8 @@
     "Tell us how long the walk in is, and whether there’s lighting at night.",
     "Message early in the day if you can, because the drive takes longer than the map suggests."
    ],
-   "local": "If you’re moving on to Sidemen, Munduk or Amed soon, get sorted before you leave Ubud. Medical help is much further away once you’re there."
+   "local": "If you’re moving on to Sidemen, Munduk or Amed soon, get sorted before you leave Ubud. Medical help is much further away once you’re there.",
+   "more": "<h2>Bali Belly treatment and IV drips in Ubud</h2><p>Between rice fields and one-lane roads, getting to a clinic with Bali Belly isn’t fun. The <a href=\"/drips/bali-belly/\">Bali Belly IV drip</a>, <a href=\"/drips/hangover/\">hangover drip</a> and <a href=\"/drips/immune-booster/\">vitamin drips</a> come to your stay in Ubud, Sayan, Penestanan or Tegallalang.</p>"
   }
  ],
  "hospitals": {
@@ -95,9 +100,9 @@
  },
  "dripPages": {
   "bali-belly": {
-   "title": "Bali Belly IV Drip: Price and What’s In It | Primary IV Bali",
-   "desc": "Bali Belly IV drip at your villa or hotel for Rp 1,940,000, about A$160. What’s in it, how it helps with dehydration, and when to go to hospital.",
-   "h1": "Back on your feet, <em>not stuck in the bathroom.</em>",
+   "title": "Bali Belly IV Drip: Treatment at Your Villa or Hotel",
+   "desc": "Bali Belly IV drip for Rp 1,940,000, about A$160, at your villa or hotel in Canggu, Seminyak, Ubud and across south Bali. Nurse visit and check included.",
+   "h1": "Bali Belly IV drip <em>at your villa</em>",
    "eyebrow": "Bali Belly IV drip",
    "sub": "Vomiting and diarrhoea take water and salt out of you faster than you can drink them. This drip puts them back.",
    "pic": "infus-bali-belly-v2",
@@ -144,14 +149,19 @@
     [
      "What if a drip doesn’t help?",
      "If you’re not improving, or your symptoms get worse, you need a doctor and possibly a stool test. Message us and we’ll point you to a hospital."
+    ],
+    [
+     "Do I need antibiotics for Bali Belly?",
+     "Often not. Antibiotics only work on some bacteria, and that’s a doctor’s decision. A drip replaces fluid; it isn’t an antibiotic."
     ]
    ],
-   "warn": ""
+   "warn": "",
+   "more": "<h2>Bali Belly treatment where you’re staying</h2><p>You don’t need to get to a clinic to be rehydrated. A nurse comes to your villa or hotel, checks you, and our doctor approves the drip before it starts. Read how the <a href=\"/bali-belly-doctor-nurse/\">nurse and doctor visit</a> works.</p><p>We come to <a href=\"/areas/canggu/\">Canggu</a>, <a href=\"/areas/seminyak-kuta-legian/\">Seminyak, Kuta and Legian</a>, <a href=\"/areas/uluwatu-jimbaran/\">Uluwatu and Jimbaran</a>, <a href=\"/areas/nusa-dua-sanur/\">Nusa Dua and Sanur</a> and <a href=\"/areas/ubud/\">Ubud</a>.</p><h2>Before you decide</h2><p>Not sure it’s serious enough? Read the <a href=\"/guides/bali-belly/\">Bali Belly treatment guide</a>, <a href=\"/guides/bali-belly-medicine/\">which medicine helps</a> and <a href=\"/guides/bali-belly-when-to-see-a-doctor/\">when to see a doctor</a>.</p>"
   },
   "immune-booster": {
-   "title": "Immune Booster IV Drip in Bali from Rp 950.000 | Primary IV Bali",
-   "desc": "Compare three immune booster IV drips in Bali, from Rp 950,000, about A$80. Vitamin C, B-complex, vitamins A, D and E, and zinc, at your villa.",
-   "h1": "Worn out halfway <em>through the trip?</em>",
+   "title": "Vitamin IV Drip Bali: Immune Booster from Rp 950,000",
+   "desc": "Vitamin and immune booster IV drips in Bali from Rp 950,000, about A$80. Vitamin C, B-complex, vitamins A, D and E and zinc, at your villa.",
+   "h1": "Vitamin and immune booster <em>IV drip in Bali</em>",
    "eyebrow": "Immune booster IV drip",
    "sub": "Long flights, late nights and a cold can leave you flat. Pick one of three vitamin drips.",
    "pic": "infus-immune-booster-v2",
@@ -192,14 +202,15 @@
      "Tell us if you’re pregnant, have kidney or heart problems, G6PD deficiency or a history of kidney stones. Some vitamin drips aren’t suitable, and we’ll check before starting."
     ]
    ],
-   "warn": "<div class=\"warn\"><p><strong>Got a fever, a bad headache or pain behind your eyes?</strong> See a doctor and get tested for dengue before you book a drip.</p></div>"
+   "warn": "<div class=\"warn\"><p><strong>Got a fever, a bad headache or pain behind your eyes?</strong> See a doctor and get tested for dengue before you book a drip.</p></div>",
+   "more": "<h2>A vitamin infusion where you’re staying</h2><p>A vitamin drip and an immune booster drip are the same thing here: normal saline with vitamins, given by a nurse at your villa or hotel after a health check. Choose the version by what you want in the bag.</p><p>We come to <a href=\"/areas/canggu/\">Canggu</a>, <a href=\"/areas/seminyak-kuta-legian/\">Seminyak, Kuta and Legian</a>, <a href=\"/areas/uluwatu-jimbaran/\">Uluwatu and Jimbaran</a>, <a href=\"/areas/nusa-dua-sanur/\">Nusa Dua and Sanur</a> and <a href=\"/areas/ubud/\">Ubud</a>.</p>"
   },
   "hangover": {
-   "title": "Hangover IV Drip in Bali: Price and What’s In It",
-   "desc": "Hangover IV drip at your villa or hotel in Bali for Rp 1,700,000, about A$140. Lactated Ringer’s, vitamin C, B-complex and minerals.",
-   "h1": "Big night. <em>Better morning.</em>",
+   "title": "Hangover IV Drip Bali: At Your Villa or Hotel",
+   "desc": "Hangover IV drip in Bali for Rp 1,700,000, about A$140. A registered nurse brings fluids, vitamins and nausea support to your villa or hotel.",
+   "h1": "Hangover IV drip <em>in Bali</em>",
    "eyebrow": "Hangover IV drip",
-   "sub": "Alcohol and Bali’s heat both dry you out. This brings fluids, minerals and vitamins to your bed.",
+   "sub": "Big night? Alcohol and Bali’s heat both dry you out. This brings fluids, minerals and vitamins to your bed.",
    "pic": "infus-hangover-v2",
    "alt": "Primary IV Bali Hangover Infusion IV infusion bag, illustration",
    "defs": [
@@ -244,25 +255,48 @@
     [
      "Will insurance cover a hangover drip?",
      "Don’t count on it. Many travel policies exclude claims linked to alcohol."
+    ],
+    [
+     "Is there a hangover IV drip near me?",
+     "If you’re staying in south Bali or Ubud, most likely yes. Send your location pin on WhatsApp and we’ll confirm we can reach you and when."
     ]
    ],
-   "warn": "<div class=\"warn\"><p><strong>Go straight to a hospital</strong> if you or a friend has blurred or snowy vision, confusion, fast breathing or fits, or can’t be woken properly after drinking. These can be signs of methanol poisoning.</p><p>Bali ambulance: 118 or 119. Source: <a href=\"https://www.smartraveller.gov.au/destinations/asia/indonesia\">Smartraveller, Indonesia</a>.</p></div>"
+   "warn": "<div class=\"warn\"><p><strong>Go straight to a hospital</strong> if you or a friend has blurred or snowy vision, confusion, fast breathing or fits, or can’t be woken properly after drinking. These can be signs of methanol poisoning.</p><p>Bali ambulance: 118 or 119. Source: <a href=\"https://www.smartraveller.gov.au/destinations/asia/indonesia\">Smartraveller, Indonesia</a>.</p></div>",
+   "more": "<h2>A hangover drip at home, villa or hotel</h2><p>The last thing you want with a hangover is a scooter ride. Message us when you wake up, send your location, and the nurse brings the IV to you in about 30 minutes, depending on where you are and the traffic.</p><p>We come to <a href=\"/areas/canggu/\">Canggu</a>, <a href=\"/areas/seminyak-kuta-legian/\">Seminyak, Kuta and Legian</a>, <a href=\"/areas/uluwatu-jimbaran/\">Uluwatu and Jimbaran</a>, <a href=\"/areas/nusa-dua-sanur/\">Nusa Dua and Sanur</a> and <a href=\"/areas/ubud/\">Ubud</a>.</p><h2>What IV hydration can and can’t do</h2><p>It puts fluid and salts straight into your bloodstream and can ease nausea. It doesn’t clear alcohol from your body, and it isn’t a cure for drinking too much.</p>"
   }
  },
  "guides": [
   {
    "slug": "bali-belly",
-   "h1": "Bali Belly: what to do, day by day",
-   "title": "Bali Belly: Symptoms, How Long It Lasts and What to Do",
-   "desc": "What to eat and drink, what to avoid, and the signs you need a doctor.",
-   "body": "<p class=\"lead\">Bali Belly is traveller’s diarrhoea. For most people it’s a rotten few days that clears up in about four. The main job is replacing the fluid you lose.</p>\n<h2>What it feels like</h2><p>Cramps, bloating, nausea, urgent and watery trips to the toilet, a mild temperature and feeling generally flat. It can start during your trip or after you get home.</p>\n<h2>The first few hours</h2><ul><li>Stop eating until the vomiting settles.</li><li>Take small sips every few minutes. Gulping often brings it back up.</li><li>Get oral rehydration sachets from an <em>apotek</em> (pharmacy) and mix them with bottled water. Ask for \"oralit\".</li><li>Stay near a toilet and out of the sun.</li></ul>\n<h2>Days one to three</h2><ul><li>Keep sipping, even if you’re not thirsty.</li><li>Eat plain food when you feel ready: rice, toast, bananas, broth.</li><li>Avoid alcohol, caffeine, spicy food and anything with artificial sweetener.</li><li>Cut back on dairy if it makes things worse.</li></ul>\n<h2>Should you take something to stop it?</h2><p>Talk to a pharmacist or doctor first. Don’t take anti-diarrhoeal medicine such as loperamide if you have a fever or blood in your stool, and don’t give it to children. It can keep the infection inside you for longer.</p>\n<h2>When a drip helps</h2><p>Drinking is the best way to rehydrate if you can manage it. A drip is useful when you can’t, because you’re vomiting everything or losing fluid faster than you can replace it. Read about our <a href=\"/drips/bali-belly/\">Bali Belly drip</a>.</p>\n<h2>When to see a doctor</h2><p>Get checked if you’re no better after a few days. A parasite may be the cause, and that needs a stool test and different medicine.</p>\n<h2>How to avoid it next time</h2><ul><li>Drink bottled or boiled water, and use it for your teeth.</li><li>Skip ice if you don’t know where it came from.</li><li>Choose food that’s cooked fresh and served hot. Be careful with buffets.</li><li>Wash your hands with soap before eating.</li></ul>\n<p class=\"src\">Sources: <a href=\"https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/travellers-diarrhoea\">Better Health Channel, Victorian Government</a>; <a href=\"https://www.healthdirect.gov.au/diarrhoea\">healthdirect Australia</a>. General information only.</p>"
+   "h1": "Bali Belly treatment: what to do, day by day",
+   "title": "Bali Belly Treatment: How to Treat It, Day by Day",
+   "desc": "How to treat Bali Belly: what to drink and eat, what to avoid, how long it lasts and when to see a doctor.",
+   "body": "<p class=\"lead\">Bali Belly is traveller’s diarrhoea. For most people it’s a rotten few days that clears up in about four. The main job is replacing the fluid you lose.</p>\n<h2>What is the best treatment?</h2><p>For most people it’s fluid, oral rehydration salts, rest and plain food. There’s no instant cure. See <a href=\"/guides/bali-belly-medicine/\">which medicine helps and which to avoid</a>, and <a href=\"/guides/bali-belly-when-to-see-a-doctor/\">when to see a doctor</a>.</p>\n<h2>What it feels like</h2><p>Cramps, bloating, nausea, urgent and watery trips to the toilet, a mild temperature and feeling generally flat. It can start during your trip or after you get home.</p>\n<h2>The first few hours</h2><ul><li>Stop eating until the vomiting settles.</li><li>Take small sips every few minutes. Gulping often brings it back up.</li><li>Get oral rehydration sachets from an <em>apotek</em> (pharmacy) and mix them with bottled water. Ask for \"oralit\".</li><li>Stay near a toilet and out of the sun.</li></ul>\n<h2>Days one to three</h2><ul><li>Keep sipping, even if you’re not thirsty.</li><li>Eat plain food when you feel ready: rice, toast, bananas, broth.</li><li>Avoid alcohol, caffeine, spicy food and anything with artificial sweetener.</li><li>Cut back on dairy if it makes things worse.</li></ul>\n<h2>Should you take something to stop it?</h2><p>Talk to a pharmacist or doctor first. Don’t take anti-diarrhoeal medicine such as loperamide if you have a fever or blood in your stool, and don’t give it to children. It can keep the infection inside you for longer.</p>\n<h2>When a drip helps</h2><p>Drinking is the best way to rehydrate if you can manage it. A drip is useful when you can’t, because you’re vomiting everything or losing fluid faster than you can replace it. Read about our <a href=\"/drips/bali-belly/\">Bali Belly IV drip</a>, or how a <a href=\"/bali-belly-doctor-nurse/\">nurse visit with a doctor on call</a> works.</p>\n<h2>When to see a doctor</h2><p>Get checked if you’re no better after a few days. A parasite may be the cause, and that needs a stool test and different medicine.</p>\n<h2>How to avoid it next time</h2><ul><li>Drink bottled or boiled water, and use it for your teeth.</li><li>Skip ice if you don’t know where it came from.</li><li>Choose food that’s cooked fresh and served hot. Be careful with buffets.</li><li>Wash your hands with soap before eating.</li></ul>\n<p class=\"src\">Sources: <a href=\"https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/travellers-diarrhoea\">Better Health Channel, Victorian Government</a>; <a href=\"https://www.healthdirect.gov.au/diarrhoea\">healthdirect Australia</a>. General information only.</p>",
+   "published": "2026-12-30"
+  },
+  {
+   "slug": "bali-belly-medicine",
+   "h1": "Bali Belly medicine: what helps and what to avoid",
+   "title": "Best Medicine for Bali Belly: What Helps, What to Avoid",
+   "desc": "Rehydration salts first, when anti-diarrhoea tablets are a bad idea, and why antibiotics need a doctor. A plain guide for Bali.",
+   "published": "2027-01-02",
+   "body": "<p class=\"lead\">No single medicine cures every case of Bali Belly. Most cases clear up on their own, so the first job is replacing the fluid you lose.</p>\n<h2>Start with oral rehydration salts</h2><p>Ask for “oralit” at an <em>apotek</em> (pharmacy). Mix it with bottled or boiled water, following the packet, and sip often. For older people and children, rehydration solution is better than plain water. Sports drinks aren’t a good substitute.</p>\n<h2>Anti-diarrhoea tablets</h2><p>Loperamide (Imodium, Gastro-Stop) slows the gut. Don’t take it if you have a fever or blood in your stool, and don’t give it to children. Ask a pharmacist or doctor before you use it.</p>\n<h2>Nausea and stomach cramps</h2><p>Anti-nausea medicine can help if you can’t keep anything down. A pharmacist or doctor can tell you which one suits you and anything else you already take.</p>\n<h2>Fever</h2><p>Fever in Bali can also be dengue, which needs a blood test. Until it’s ruled out, don’t take ibuprofen or aspirin, because they can raise the risk of bleeding.</p>\n<h2>Do you need antibiotics?</h2><p>Often not. They only work on some bacteria and do nothing for viruses. For the right bacterial infection they can shorten it by a day or two, but they also raise your chance of picking up resistant bacteria. In Indonesia it’s illegal to buy prescription medicine without a valid prescription from an Indonesian doctor, so see a doctor rather than asking a friend for leftovers.</p>\n<h2>If it drags on</h2><p>Diarrhoea caused by a parasite can go on for weeks without the right treatment. A stool test tells the doctor what you’re dealing with.</p>\n<h2>Where an IV drip fits</h2><p>A drip doesn’t kill the germ. It replaces fluid when you can’t keep it down. See the <a href=\"/drips/bali-belly/\">Bali Belly IV drip</a>.</p>\n<p class=\"src\">Sources: <a href=\"https://www.healthdirect.gov.au/diarrhoea\">healthdirect Australia: diarrhoea</a>; <a href=\"https://www.healthdirect.gov.au/gastroenteritis\">healthdirect Australia: gastroenteritis</a>; <a href=\"https://www.healthdirect.gov.au/dengue-fever\">healthdirect Australia: dengue fever</a>; <a href=\"https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html\">CDC Yellow Book: travelers’ diarrhea</a>; <a href=\"https://www.smartraveller.gov.au/destinations/asia/indonesia\">Smartraveller, Indonesia</a>. General information only, not a diagnosis.</p>"
+  },
+  {
+   "slug": "bali-belly-when-to-see-a-doctor",
+   "h1": "Bali Belly: when to see a doctor",
+   "title": "Bali Belly Symptoms and When to See a Doctor",
+   "desc": "Common Bali Belly symptoms, how long it usually lasts, and the warning signs that mean you need a doctor or a hospital.",
+   "published": "2027-01-02",
+   "body": "<p class=\"lead\">Most Bali Belly passes in a few days. Knowing the warning signs tells you when waiting it out is the wrong call.</p>\n<h2>Common symptoms</h2><p>Watery diarrhoea, stomach cramps, nausea, vomiting and sometimes a mild temperature.</p>\n<h2>How long it lasts</h2><p>It often clears up in about four days. Bacterial cases that aren’t treated usually last 3 to 7 days, viral ones 2 to 3 days, and parasites can go on for weeks.</p>\n<h2>Go to a hospital now</h2><p>Call 118 or 119, or get to an emergency department, if someone:</p>\n<ul><li>is passing little or no urine, or has other signs of severe dehydration</li><li>is confused, faints or is hard to wake</li><li>has severe or constant stomach pain, or a swollen belly</li><li>is vomiting or passing a lot of blood, or vomiting dark green fluid</li></ul>\n<h2>See a doctor soon</h2><ul><li>Blood or mucus in your stool</li><li>A fever</li><li>Vomiting or diarrhoea that isn’t improving after 48 hours</li><li>Weight loss you can’t explain</li></ul>\n<h2>Children, pregnancy and older people</h2><p>Get medical advice early. Small children and older people dehydrate faster, and babies under six months should be seen as soon as possible.</p>\n<h2>If there are no warning signs</h2><p>Sip fluids and oral rehydration salts, and follow the <a href=\"/guides/bali-belly/\">day by day treatment guide</a>. If you can’t keep anything down, ask about a <a href=\"/bali-belly-doctor-nurse/\">nurse visit with a doctor on call</a>.</p>\n<p class=\"src\">Sources: <a href=\"https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/travellers-diarrhoea\">Better Health Channel, Victorian Government</a>; <a href=\"https://www.healthdirect.gov.au/diarrhoea\">healthdirect Australia: diarrhoea</a>; <a href=\"https://www.healthdirect.gov.au/gastroenteritis\">healthdirect Australia: gastroenteritis</a>; <a href=\"https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travelers-diarrhea.html\">CDC Yellow Book: travelers’ diarrhea</a>; <a href=\"https://www.smartraveller.gov.au/destinations/asia/indonesia\">Smartraveller, Indonesia</a>. General information only, not a diagnosis.</p>"
   },
   {
    "slug": "travel-insurance-bali-belly",
    "h1": "Claiming a Bali Belly drip on travel insurance",
    "title": "Travel Insurance and Bali Belly: What Australians Should Know",
    "desc": "What to ask your insurer, and the paperwork to collect before you leave Bali.",
-   "body": "<p class=\"lead\">Medicare doesn’t cover you in Indonesia. If you get sick in Bali, you or your travel insurer pay for it.</p>\n<h2>Call your insurer first if you can</h2><p>Your policy should list a 24-hour assistance number. Ask them three things:</p><ul><li>Does my policy cover treatment by a visiting nurse, or only at a clinic or hospital?</li><li>Do I need approval before I’m treated?</li><li>What’s my excess?</li></ul><p>If you’re seriously ill, get treatment first and call from the hospital.</p>\n<h2>Check the excess against the price</h2><p>Our Bali Belly drip is Rp 1,940,000, about A$160. If your excess is A$200 or more, a claim for the drip alone won’t pay you anything back. It can still be worth keeping the receipt in case you need more treatment later.</p>\n<h2>What to collect</h2><ul><li>An itemised receipt with your full name, the date and each item listed</li><li>A note of your symptoms and when they started</li><li>Proof of payment</li><li>Pharmacy receipts</li></ul><p>We give you an itemised receipt. Tell us your name as it appears on your passport.</p>\n<h2>What may not be covered</h2><p>Many policies exclude claims linked to alcohol, so don’t expect to claim a hangover drip. Vitamin drips you choose for general wellbeing are unlikely to be covered either. Existing medical conditions may need to be declared before you travel.</p>\n<h2>If you need a hospital</h2><p>Smartraveller says hospitals in Indonesia usually want proof of insurance, a deposit, or a written payment guarantee. Keep your policy number and the assistance number on your phone.</p>\n<p class=\"src\">Source: <a href=\"https://www.smartraveller.gov.au/destinations/asia/indonesia\">Smartraveller, Indonesia</a>. This is general information, not insurance advice. Your policy wording decides what’s covered.</p>"
+   "body": "<p class=\"lead\">Medicare doesn’t cover you in Indonesia. If you get sick in Bali, you or your travel insurer pay for it.</p>\n<h2>Call your insurer first if you can</h2><p>Your policy should list a 24-hour assistance number. Ask them three things:</p><ul><li>Does my policy cover treatment by a visiting nurse, or only at a clinic or hospital?</li><li>Do I need approval before I’m treated?</li><li>What’s my excess?</li></ul><p>If you’re seriously ill, get treatment first and call from the hospital.</p>\n<h2>Check the excess against the price</h2><p>Our Bali Belly drip is Rp 1,940,000, about A$160. If your excess is A$200 or more, a claim for the drip alone won’t pay you anything back. It can still be worth keeping the receipt in case you need more treatment later.</p>\n<h2>What to collect</h2><ul><li>An itemised receipt with your full name, the date and each item listed</li><li>A note of your symptoms and when they started</li><li>Proof of payment</li><li>Pharmacy receipts</li></ul><p>We give you an itemised receipt. Tell us your name as it appears on your passport.</p>\n<h2>What may not be covered</h2><p>Many policies exclude claims linked to alcohol, so don’t expect to claim a hangover drip. Vitamin drips you choose for general wellbeing are unlikely to be covered either. Existing medical conditions may need to be declared before you travel.</p>\n<h2>If you need a hospital</h2><p>Smartraveller says hospitals in Indonesia usually want proof of insurance, a deposit, or a written payment guarantee. Keep your policy number and the assistance number on your phone.</p>\n<p class=\"src\">Source: <a href=\"https://www.smartraveller.gov.au/destinations/asia/indonesia\">Smartraveller, Indonesia</a>. This is general information, not insurance advice. Your policy wording decides what’s covered.</p>",
+   "published": "2026-12-30"
   }
  ],
  "legal": [

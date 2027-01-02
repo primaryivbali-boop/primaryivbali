@@ -9,7 +9,7 @@ export const generateStaticParams = () => C.areas.map((a) => ({ slug: a.slug }))
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const a = find(slug);
-  return meta(`/areas/${slug}/`, `IV Drip in ${a.name} | Primary IV Bali`, `IV drips at your villa or hotel in ${a.name}, from Rp 950,000${slug === "ubud" ? " plus Rp 150,000 travel" : ""}. Booking tips and the nearest emergency department.`);
+  return meta(`/areas/${slug}/`, `IV Drip ${a.name}: Bali Belly and Hangover Drips`, `Bali Belly, hangover and vitamin IV drips at your villa or hotel in ${a.name}, from Rp 950,000${slug === "ubud" ? " plus Rp 150,000 travel" : ""}. Book on WhatsApp.`);
 }
 export default async function Page({ params }) {
   const { slug } = await params;
