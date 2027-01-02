@@ -1,6 +1,6 @@
 # Panduan tetap website Primary IV Bali
 
-Versi 4, 30 Desember 2026. Website dibuat dengan Next.js, bertema biru laut, dengan gambar kantong infus Primary IV Bali dan alur langsung ke WhatsApp. Menggantikan panduan versi 3. Baca file ini sebelum mengubah apa pun di primaryivbali.com. Kalau permintaan baru bertentangan dengan panduan ini, tanyakan dulu, ubah panduannya, lalu websitenya.
+Versi 5, 2 Januari 2027. Website dibuat dengan Next.js, bertema biru laut, dengan gambar kantong infus Primary IV Bali dan alur langsung ke WhatsApp. Menggantikan panduan versi 4. Baca file ini sebelum mengubah apa pun di primaryivbali.com. Kalau permintaan baru bertentangan dengan panduan ini, tanyakan dulu, ubah panduannya, lalu websitenya.
 
 ## 1. Ringkasan
 
@@ -23,16 +23,16 @@ Versi 4, 30 Desember 2026. Website dibuat dengan Next.js, bertema biru laut, den
 
 Tujuannya satu ketukan dari mana saja ke WhatsApp. **Tidak ada form, kalkulator, atau "Plan your visit"** (permintaan pemilik).
 
-1. Hero: layanan, tombol Book, dan tiga kantong infus berharga. Mengetuk kantong langsung membuka WhatsApp.
+1. Hero: judul "Fast IV Drip, More Bali", kalimat pemilik, tombol **Book on WhatsApp**, tombol **See Drips & Prices**, tiga fakta (24 Hours, Professional doctors & nurses, sekitar 45 menit di selatan), dan foto milik pemilik.
 2. Kartu drip langsung di bawah hero: gambar, harga, tombol Book on WhatsApp. Tautan kecil ke halaman detail.
 3. Pesan WhatsApp sudah menyebut paket.
 
-Di HP ada bar hijau "Book on WhatsApp" selebar layar yang selalu menempel di bawah. Di layar besar berupa tombol bulat di kanan bawah.
+Di HP ada bar hijau "Book on WhatsApp" selebar layar di bawah; di beranda bar ini baru muncul setelah tombol hero tergulir lewat, supaya tidak ada dua tombol yang sama. Di layar besar berupa tombol bulat di kanan bawah.
 
 ## 4. Urutan beranda (jangan diubah)
 
 1. Navbar: **selalu putih** supaya logo terbaca. Drips, How it works, Areas, FAQ, mata uang, Book
-2. Hero biru laut tua: judul dan tombol di kiri, tiga kantong infus di kanan (di HP di bawah judul)
+2. Hero terang: teks dan dua tombol di kiri, foto di kanan dengan kartu tiga fakta di bagian bawahnya. Di HP urutannya judul, kalimat, tombol, tiga fakta, foto
 3. Choose your drip
 4. Baris kepercayaan
 5. Bali Belly: kantong besar, daftar centang, harga
@@ -56,7 +56,8 @@ Putih untuk latar, biru laut untuk identitas, hijau WhatsApp **hanya untuk tombo
 | blue | `#0B6A94` | logo, tautan, pilihan aktif, ikon |
 | blue-deep | `#0A4A6B` | ajakan terakhir |
 | sky | `#E5F3F7` | latar halaman dalam |
-| hero | gradasi `#06324A` ke `#0F8AA6` | hero beranda dan ajakan terakhir |
+| hero | gradasi terang `#E9F6F9` ke putih | hero beranda |
+| gelap | gradasi `#06324A` ke `#0B6A94` | ajakan terakhir |
 | mist | `#F4F9FB` | section selang-seling |
 | sand | `#FDF6EE` | section hangat |
 | cta | `#25D366` dengan teks `#06250F` | tombol booking |
@@ -71,7 +72,8 @@ Putih untuk latar, biru laut untuk identitas, hijau WhatsApp **hanya untuk tombo
 
 ### Gambar produk
 
-- **Tidak ada foto orang** (permintaan pemilik). Pakai gambar kantong infus buatan sendiri berlabel Primary IV Bali.
+- Kartu drip memakai gambar kantong infus buatan sendiri berlabel Primary IV Bali. Foto orang hanya di hero dan galeri, dan hanya foto dari pemilik sendiri.
+- Foto hero (`web/public/images/hero-villa-v1-*.webp`, dibuat dengan `web/art/hero.py`): tas perawat dan orang yang bukan pasien dipotong, hanya cahaya dan warna yang dirapikan. Wajah dan tubuh tidak boleh diubah.
 - Warna cairan: Bali Belly toska, Immune Booster kuning, Hangover merah muda. Warna hanya pembeda, bukan warna obat asli. Footer menulis bahwa gambar ini ilustrasi.
 - Gambar dibuat oleh `web/art/bags.mjs`, lalu `web/art/webp.py` dan `web/art/share.mjs` (gambar saat tautan dibagikan).
 - Jangan memakai gambar, logo, atau nama klinik pesaing.
@@ -112,7 +114,7 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 - Konfirmasi: perawat terdaftar, dokter siaga, kunjungan malam, kuitansi asuransi, alat steril sekali pakai, durasi 45 sampai 60 menit
 - Nama dokter, nomor SIP, nama klinik atau badan usaha, jam buka, email, Instagram
 - Persetujuan isi halaman legal, terutama aturan pembatalan dan refund
-- Foto asli dan ulasan asli
+- Ulasan asli
 
 ## 10. Cara mengubah
 

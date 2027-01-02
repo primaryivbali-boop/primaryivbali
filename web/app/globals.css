@@ -51,20 +51,18 @@ button,select,input{font-family:var(--body)}
 .sheet{position:fixed;inset:var(--nav) 0 0;z-index:28;background:#fff;padding:24px var(--pad) 40px;overflow:auto}
 .sheet a{display:block;color:var(--ink);text-decoration:none;font:600 24px/1.25 var(--head);padding:13px 0;border-bottom:1px solid var(--line)}.sheet .cur{margin-top:24px}
 
-.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#06324a 0%,#0a5578 48%,#0f8aa6 100%);color:#fff;padding:clamp(36px,5vw,72px) var(--pad) clamp(44px,5vw,72px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,4vw,56px);align-items:center}
-.hero .eye{color:#9ff0f5}.hero em{color:#9ff0f5}
-.hero .sub{font-size:1.15em;color:#dbeef5;max-width:48ch;margin-top:22px}
-.hero .txt{font-weight:600;color:#fff}
-.hero .ticks .ic{color:#9ff0f5}
+.hero{position:relative;overflow:hidden;background:radial-gradient(80% 60% at 85% 10%,#c9eef3 0%,#c9eef300 70%),linear-gradient(180deg,#e9f6f9 0%,#f6fbfc 70%,#fff 100%);padding:clamp(40px,5vw,72px) var(--pad) clamp(44px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{color:var(--ink)}.hero em{color:var(--blue)}
+.hero .sub{font-size:1.15em;color:var(--muted);max-width:44ch;margin-top:20px}
+.hero .row{gap:12px}
+.btn.ghost{background:var(--white);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn.ghost:hover{background:var(--sky);color:var(--ink)}
+.shot{position:relative;width:100%;max-width:500px;justify-self:end}
+.shot>img{width:100%;aspect-ratio:4/5;border-radius:32px;box-shadow:0 40px 60px -40px #0a4a6b8c}
+.facts{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);list-style:none;margin:-48px 14px 0;padding:16px 4px;background:var(--white);border-radius:22px;box-shadow:0 22px 40px -24px #0a4a6b80;text-align:center}
+.facts li{margin:0;padding:0 6px;font-size:13px;line-height:1.35;color:var(--muted)}.facts li+li{border-left:1px solid var(--line)}
+.facts strong{display:block;font:600 clamp(16px,4.4vw,21px)/1.35 var(--head);color:var(--ink);white-space:nowrap}
 .ticks{list-style:none;padding:0;display:grid;gap:10px;margin-top:30px}.ticks li{display:flex;gap:10px;margin:0;align-items:center}.ticks .ic{width:22px;height:22px;color:var(--blue)}
-.bags{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:center;gap:clamp(6px,1vw,14px);position:relative}
-.bags::before{content:"";position:absolute;inset:-12% -8%;background:radial-gradient(closest-side,#8ff4ff59,#8ff4ff00);pointer-events:none}
-.bag{position:relative;text-align:center;min-width:0}
-.bag .stage{background:none;padding:0;min-height:0}.bag img{filter:drop-shadow(0 26px 24px #00152a80);animation:float 6s ease-in-out infinite}
-.bag:nth-child(1) img{animation-delay:-2s}.bag:nth-child(3) img{animation-delay:-4s}
-@keyframes float{50%{transform:translateY(-10px)}}
-.bag p{display:grid;line-height:1.3;margin-top:16px;font-size:14px;color:#dbeef5}.bag strong{font:600 clamp(17px,1.8vw,24px)/1.3 var(--head);color:#fff;font-variant-numeric:tabular-nums}
 .stage{display:flex;justify-content:center;align-items:center;border-radius:28px;padding:28px 16px}
 .stage img{width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain;transition:transform .35s}
 .stage:hover img{transform:translateY(-6px) scale(1.03)}
@@ -158,7 +156,7 @@ footer .end{margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}
 }
 @media(max-width:980px){
 .hero .wrap,.belly,.areas,.faq,.stag,.side2{grid-template-columns:minmax(0,1fr)}
-.bags{max-width:520px;width:100%;margin:0 auto}.side2 aside{position:static}
+.shot{justify-self:center;max-width:520px}.side2 aside{position:static}
 .grid{grid-template-columns:minmax(0,1fr);max-width:520px;margin:0 auto}
 .guar{grid-template-columns:1fr 1fr}.belly .stage,.stag>.stage{height:440px}
 .xtra{grid-template-columns:1fr 1fr}.xtra p:last-child:not(:nth-child(2)){grid-column:1/-1}
@@ -167,8 +165,9 @@ footer .top{grid-template-columns:1fr 1fr}footer .top>div:first-child{grid-colum
 @media(max-width:700px){
 .wa{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));height:56px;justify-content:center;gap:10px;opacity:1;transform:none;pointer-events:auto}.wa span{max-width:none;font-weight:700;font-size:17px}.wa:hover span,.wa:focus-visible span{max-width:none;margin:0}.tip{display:none}
 footer{padding-bottom:96px}
-/* On phones the bottom bar is the hero button, so the bags and prices move up into view */
-.hero{padding-top:28px;padding-bottom:40px}.hero .row,.hero .ticks{display:none}.hero .sub{margin-top:16px}.hero h1{font-size:2.45rem}
+/* The bottom bar waits until the hero buttons have scrolled away, so there is only one booking button at a time */
+body.hero-cta .wa{opacity:0;visibility:hidden;transform:translateY(140%);pointer-events:none}
+.hero{padding-top:28px;padding-bottom:36px}.hero .wrap{gap:26px}.hero .sub{margin-top:14px}.hero h1{font-size:2.65rem}.hero .row{margin-top:22px;gap:10px}.hero .btn.big{min-height:54px;font-size:17px}.shot{display:flex;flex-direction:column;gap:14px}.facts{order:-1;margin:0;box-shadow:0 14px 30px -22px #0a4a6b80}.shot>img{aspect-ratio:1/1;object-position:50% 70%;border-radius:24px}
 .phead+.sec{padding-top:32px}
 .how{grid-template-columns:1fr}
 .feat{grid-template-columns:1fr}.feat>img{min-height:0;height:230px}.feat.face>img{height:320px}
