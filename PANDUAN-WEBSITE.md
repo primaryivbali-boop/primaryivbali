@@ -94,7 +94,7 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 ## 7. Halaman
 
-`/`, `/drips/bali-belly/`, `/drips/immune-booster/`, `/drips/hangover/`, `/how-it-works/`, `/faq/`, `/legal/terms/`, `/legal/privacy/`, `/legal/medical-consent/`, `/legal/refund/`, ditambah halaman `/areas/…` dan `/guides/…` untuk SEO. Alamat versi lama dialihkan lewat `.htaccess`.
+`/`, `/drips/bali-belly/`, `/drips/immune-booster/`, `/drips/hangover/`, `/bali-iv-drip-whatsapp/` (nomor, jam, area; dibuat untuk pencarian ChatGPT), `/how-it-works/`, `/faq/`, `/legal/terms/`, `/legal/privacy/`, `/legal/medical-consent/`, `/legal/refund/`, ditambah halaman `/areas/…` dan `/guides/…` untuk SEO. Alamat versi lama dialihkan lewat `.htaccess`.
 
 ## 8. Tulisan dan klaim
 

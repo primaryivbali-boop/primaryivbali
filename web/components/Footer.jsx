@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Logo } from "./Header";
-import { wa, DRIPS, PHONE, DOCTOR, SIP, CLINIC, HOURS } from "@/lib/site";
+import { wa, DRIPS, PHONE, DOCTOR, SIP, CLINIC, HOURS, CONTACT } from "@/lib/site";
 
 const Col = ({ title, items }) => <div><h2>{title}</h2><ul>{items.map(([u, n]) => <li key={u}><Link href={u}>{n}</Link></li>)}</ul></div>;
 
@@ -15,7 +15,7 @@ export default function Footer() {
           {HOURS && <><h2 className="hours">Operation Hours</h2><p>{HOURS}</p></>}
         </div>
         <Col title="Drips" items={[...DRIPS.map((d) => [`/drips/${d.slug}/`, d.name]), ["/#drips", "Prices"]]} />
-        <Col title="Help" items={[["/how-it-works/", "How it works"], ["/#areas", "Areas"], ["/faq/", "FAQ"], ["/guides/", "Guides"]]} />
+        <Col title="Help" items={[["/how-it-works/", "How it works"], ["/#areas", "Areas"], ["/faq/", "FAQ"], [CONTACT, "WhatsApp number"], ["/guides/", "Guides"]]} />
         <Col title="Legal" items={[["/legal/terms/", "Terms"], ["/legal/privacy/", "Privacy"], ["/legal/medical-consent/", "Medical consent"], ["/legal/refund/", "Cancellations and refunds"]]} />
       </div>
       <div className="end small">
