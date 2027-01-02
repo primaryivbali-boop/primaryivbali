@@ -167,7 +167,11 @@ footer .top{grid-template-columns:1fr 1fr}footer .top>div:first-child{grid-colum
 footer{padding-bottom:96px}
 /* The bottom bar waits until the hero buttons have scrolled away, so there is only one booking button at a time */
 body.hero-cta .wa{opacity:0;visibility:hidden;transform:translateY(140%);pointer-events:none}
-.hero{padding-top:28px;padding-bottom:36px}.hero .wrap{gap:26px}.hero .sub{margin-top:14px}.hero h1{font-size:2.65rem}.hero .row{margin-top:22px;gap:10px}.hero .btn.big{min-height:54px;font-size:17px}.shot{display:flex;flex-direction:column;gap:14px}.facts{order:-1;margin:0;box-shadow:0 14px 30px -22px #0a4a6b80}.shot>img{aspect-ratio:1/1;object-position:50% 70%;border-radius:24px}
+/* On phones the headline, both buttons and the whole photo fit on the first screen. The photo keeps its shape and is never cropped. */
+.hero{padding-top:14px;padding-bottom:36px}.hero .wrap{gap:14px}.hero h1{font-size:clamp(1.6rem,8vw,2.2rem);line-height:1.15;margin:0}.hero .sub{margin-top:8px;font-size:15px;line-height:1.45}
+.hero .row{display:grid;grid-template-columns:1.2fr 1fr;margin-top:14px;gap:8px}.hero .btn.big{min-height:48px;padding:8px 6px;gap:6px;font-size:14px}.hero .btn.big .wi{width:18px;height:18px}
+.shot{display:flex;flex-direction:column;align-items:center;gap:24px}.facts{align-self:stretch;margin:0;box-shadow:0 14px 30px -22px #0a4a6b80}
+.shot>img{width:auto;max-width:100%;height:clamp(260px,calc(100svh - 300px),calc((100vw - 40px) * 1.25));border-radius:22px}
 .phead+.sec{padding-top:32px}
 .how{grid-template-columns:1fr}
 .feat{grid-template-columns:1fr}.feat>img{min-height:0;height:230px}.feat.face>img{height:320px}
