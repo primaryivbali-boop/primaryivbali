@@ -8,7 +8,7 @@ import C from "@/data/content.json";
 import { DRIPS, drip, dripMsg, NIGHT, UBUD } from "@/lib/site";
 
 const BASE = process.env.ASSET_BASE ?? "/";
-const FACTS = [["24 Hours", "Monday to Sunday"], ["Professional", "Doctors & nurses"], ["~45 min", "Arrival, South Bali"]];
+const FACTS = [["24 Hours", "Monday to Sunday"], ["Professional", "Doctors & nurses"], ["30 min", "Arrival, based on your location and traffic"]];
 const TRUST = [["house-line", "A nurse at your door"], ["stethoscope", "Doctor on call"], ["package", "Sterile, single-use kits"], ["receipt", "Receipt for your insurer"], ["currency-circle-dollar", "Clear pricing"]];
 
 export const Extras = () => (

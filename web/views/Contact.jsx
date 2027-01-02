@@ -7,7 +7,7 @@ const ROWS = [
   ["WhatsApp", <><a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener" data-wa="contact-number">{PHONE}</a></>],
   ["Hours", HOURS],
   ["Where we come", <>Villas, hotels and homes in {AREA_LINKS.map(([n, s], i) => <span key={n}>{i ? (i === AREA_LINKS.length - 1 ? " and " : ", ") : ""}<Link href={`/areas/${s}/`}>{n}</Link></span>)}.</>],
-  ["Arrival time", "Usually within about 45 minutes in the southern areas. Ubud and farther areas can take longer. We confirm a time when you book."],
+  ["Arrival time", "About 30 minutes, based on your location and traffic. We confirm a time when you book."],
   ["Extra charges", `Visits from 10 pm to 6 am add ${rp(NIGHT.IDR)}. Travel to the Ubud area adds ${rp(UBUD.IDR)}.`],
   ["What to send us", "Your symptoms, your villa or hotel name with a location pin, how many people need a drip, and your preferred time."],
 ];
