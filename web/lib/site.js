@@ -4,6 +4,8 @@ export const SITE = "https://primaryivbali.com";
 export const WHATSAPP = "6281993552159"; // digits only, the owner's own number
 export const PHONE = "+62 819 9355 2159";
 export const CONTACT = "/bali-iv-drip-whatsapp/";
+// Google Ads tag ("AW-...") and the label of the WhatsApp click conversion. Empty means no tracking is loaded.
+export const ADS_ID = "", ADS_LABEL = "";
 export const UPDATED = "2026-12-30";
 // Fill these in when the owner sends them. Empty values are not shown.
 export const DOCTOR = "", SIP = "", CLINIC = "", HOURS = "Monday - Sunday 24 Hours";

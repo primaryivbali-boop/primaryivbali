@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { WaIcon } from "./ui";
-import { wa } from "@/lib/site";
+import { wa, ADS_ID, ADS_LABEL } from "@/lib/site";
 
 export default function Floating() {
   const [on, setOn] = useState(false);
@@ -12,10 +12,12 @@ export default function Floating() {
     let closed;
     try { closed = localStorage.getItem("tipClosed"); } catch {}
     const b = closed ? 0 : setTimeout(() => setTip(true), 8000);
-    // Analytics hook: active once Google Analytics is installed.
+    // Counts WhatsApp taps once a Google tag is installed (see ADS_ID in lib/site.js).
     const track = (e) => {
       const l = e.target.closest("[data-wa]");
-      if (l && window.gtag) window.gtag("event", "whatsapp_click", { location: l.dataset.wa, drip_id: l.dataset.drip || "" });
+      if (!l || !window.gtag) return;
+      window.gtag("event", "whatsapp_click", { location: l.dataset.wa, drip_id: l.dataset.drip || "" });
+      if (ADS_LABEL) window.gtag("event", "conversion", { send_to: `${ADS_ID}/${ADS_LABEL}` });
     };
     addEventListener("scroll", show, { passive: true });
     document.addEventListener("click", track);
