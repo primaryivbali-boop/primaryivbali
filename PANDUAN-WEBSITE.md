@@ -134,3 +134,9 @@ Lalu di `web/`: `npm install`, `npm run publish-site` (bangun dan salin ke folde
 - Jangan memakai foto usaha lain (termasuk dari Google Maps), foto stok, atau gambar AI sebagai pasien.
 - Jangan menulis jumlah pasien yang tidak bisa dibuktikan.
 - Menambah foto: `python3 art/pasien.py FOLDER_FOTO` di folder `web/`, lalu `node publish.mjs`. Skrip ini memotong foto dan membuang data lokasi GPS.
+
+## Logo
+
+- Tulisan "PRIMARY" dengan huruf I biasa, lalu "IV BALI" kecil di sampingnya. Jangan mengganti huruf I dengan bentuk tetesan atau gambar lain (permintaan pemilik).
+- Logo yang sama dipakai di header, footer, dan label gambar kantong drip (`web/art/bags.mjs`).
+- Kalau gambar diubah, beri nama file baru (misalnya akhiran `-v3`) agar HP pengunjung tidak menampilkan gambar lama dari cache.

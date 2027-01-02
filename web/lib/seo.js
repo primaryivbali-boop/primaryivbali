@@ -3,14 +3,14 @@ import { SITE, WHATSAPP, DRIPS, rp, AREA_LINKS } from "./site";
 export const meta = (path, title, description) => ({
   title, description,
   alternates: { canonical: path },
-  openGraph: { type: "website", siteName: "Primary IV Bali", title, description, url: path, images: ["/images/share-infus.jpg"] },
+  openGraph: { type: "website", siteName: "Primary IV Bali", title, description, url: path, images: ["/images/share-infus-v2.jpg"] },
   twitter: { card: "summary_large_image" },
 });
 
 const prices = DRIPS.flatMap((d) => d.variants.map((v) => v.IDR));
 export const ORG = {
   "@type": ["MedicalBusiness", "LocalBusiness"], "@id": SITE + "/#business", name: "Primary IV Bali", url: SITE + "/",
-  image: SITE + "/images/share-infus.jpg", telephone: "+" + WHATSAPP,
+  image: SITE + "/images/share-infus-v2.jpg", telephone: "+" + WHATSAPP,
   contactPoint: { "@type": "ContactPoint", contactType: "WhatsApp booking", telephone: "+" + WHATSAPP, url: `https://wa.me/${WHATSAPP}`, availableLanguage: ["English", "Indonesian"] },
   openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" },
   description: "IV drip home visits for travellers at villas and hotels in Bali.", currenciesAccepted: "IDR",
