@@ -6,6 +6,7 @@ import Shell from "@/components/Shell";
 import Home from "@/views/Home";
 import Drip from "@/views/Drip";
 import HowItWorks from "@/views/HowItWorks";
+import Contact from "@/views/Contact";
 import FaqPage from "@/views/FaqPage";
 import Area from "@/views/Area";
 import { GuideList, Guide } from "@/views/Guides";
@@ -21,6 +22,7 @@ function view(path) {
   if (a === "legal") return <Legal slug={b} />;
   if (a === "how-it-works") return <HowItWorks />;
   if (a === "faq") return <FaqPage />;
+  if (a === "bali-iv-drip-whatsapp") return <Contact />;
   return <NotFound />;
 }
 

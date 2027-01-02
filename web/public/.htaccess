@@ -8,7 +8,7 @@ RedirectMatch 301 ^/hangover-iv-drip/?$ /drips/hangover/
 RedirectMatch 301 ^/immune-booster-iv-drip/?$ /drips/immune-booster/
 RedirectMatch 301 ^/about/?$ /how-it-works/
 RedirectMatch 301 ^/prices/?$ /
-RedirectMatch 301 ^/contact/?$ /
+RedirectMatch 301 ^/contact/?$ /bali-iv-drip-whatsapp/
 RedirectMatch 301 ^/areas/?$ /
 RedirectMatch 301 ^/privacy/?$ /legal/privacy/
 <IfModule mod_headers.c>
