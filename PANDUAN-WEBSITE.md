@@ -27,12 +27,12 @@ Tujuannya satu ketukan dari mana saja ke WhatsApp. **Tidak ada form, kalkulator,
 2. Kartu drip langsung di bawah hero: gambar, harga, tombol Book on WhatsApp. Tautan kecil ke halaman detail.
 3. Pesan WhatsApp sudah menyebut paket.
 
-Di HP ada bar hijau "Book on WhatsApp" selebar layar di bawah; di beranda bar ini baru muncul setelah tombol hero tergulir lewat, supaya tidak ada dua tombol yang sama. Di layar besar berupa tombol bulat di kanan bawah.
+Di HP ada bar hijau "Book on WhatsApp" selebar layar di bawah; di beranda bar ini baru muncul setelah seluruh hero tergulir lewat, supaya tidak menutupi foto. Di layar besar berupa tombol bulat di kanan bawah.
 
 ## 4. Urutan beranda (jangan diubah)
 
 1. Navbar: **selalu putih** supaya logo terbaca. Drips, How it works, Areas, FAQ, mata uang, Book
-2. Hero terang: teks dan dua tombol di kiri, foto di kanan dengan kartu tiga fakta di bagian bawahnya. Di HP urutannya judul, kalimat, tombol, tiga fakta, foto
+2. Hero terang: teks dan dua tombol di kiri, foto di kanan dengan kartu tiga fakta di bagian bawahnya. Di HP urutannya judul (satu baris), kalimat, dua tombol bersebelahan, foto, tiga fakta. **Foto harus tampil utuh di layar pertama HP, tidak boleh terpotong** (permintaan pemilik), jadi jangan beri potongan `object-fit` pada foto itu
 3. Choose your drip
 4. Baris kepercayaan
 5. Bali Belly: kantong besar, daftar centang, harga
