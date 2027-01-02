@@ -7,9 +7,7 @@ import { msg, DRIPS } from "@/lib/site";
 
 export const Logo = () => (
   <span className="logo" role="img" aria-label="Primary IV Bali">
-    <span aria-hidden="true">PR</span>
-    <svg viewBox="0 0 11 24" aria-hidden="true"><path d="M5.5 0v11" stroke="currentColor" strokeWidth="2.6" fill="none" /><path className="drop" d="M5.5 9.5c0 0-4.4 5.4-4.4 8.6a4.4 4.4 0 0 0 8.8 0c0-3.2-4.4-8.6-4.4-8.6Z" /></svg>
-    <span aria-hidden="true">MARY</span><small aria-hidden="true">IV BALI</small>
+    <span aria-hidden="true">PRIMARY</span><small aria-hidden="true">IV BALI</small>
   </span>
 );
 

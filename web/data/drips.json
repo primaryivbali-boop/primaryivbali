@@ -9,7 +9,7 @@
    "slug": "bali-belly",
    "name": "Bali Belly",
    "forWho": "For vomiting, diarrhoea and dehydration",
-   "image": "infus-bali-belly",
+   "image": "infus-bali-belly-v2",
    "alt": "Primary IV Bali Bali Belly IV infusion bag, illustration",
    "tint": "t1",
    "variants": [
@@ -34,7 +34,7 @@
    "slug": "immune-booster",
    "name": "Immune Booster",
    "forWho": "For long flights, late nights and the tail end of a cold",
-   "image": "infus-immune-booster",
+   "image": "infus-immune-booster-v2",
    "alt": "Primary IV Bali Immune Booster IV infusion bag, illustration",
    "tint": "t2",
    "variants": [
@@ -87,7 +87,7 @@
    "slug": "hangover",
    "name": "Hangover Infusion",
    "forWho": "For headache, nausea and a dry mouth after a big night",
-   "image": "infus-hangover",
+   "image": "infus-hangover-v2",
    "alt": "Primary IV Bali Hangover Infusion IV infusion bag, illustration",
    "tint": "t3",
    "variants": [

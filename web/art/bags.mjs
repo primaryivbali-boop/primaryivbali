@@ -5,9 +5,9 @@ import { mkdirSync, readFileSync } from "node:fs";
 const { chromium } = createRequire("/")("playwright");
 
 const BAGS = [
-  { file: "infus-bali-belly", name: "Bali Belly", light: "#b9f1f3", mid: "#3fcbd6", deep: "#0a8fa3", ink: "#07677a" },
-  { file: "infus-immune-booster", name: "Immune Booster", light: "#ffe9a8", mid: "#ffbf2e", deep: "#e08600", ink: "#9a5a00" },
-  { file: "infus-hangover", name: "Hangover", light: "#ffd0d6", mid: "#ff7f93", deep: "#d93a5c", ink: "#a82443" },
+  { file: "infus-bali-belly-v2", name: "Bali Belly", light: "#b9f1f3", mid: "#3fcbd6", deep: "#0a8fa3", ink: "#07677a" },
+  { file: "infus-immune-booster-v2", name: "Immune Booster", light: "#ffe9a8", mid: "#ffbf2e", deep: "#e08600", ink: "#9a5a00" },
+  { file: "infus-hangover-v2", name: "Hangover", light: "#ffd0d6", mid: "#ff7f93", deep: "#d93a5c", ink: "#a82443" },
 ];
 const font = (f) => `data:font/woff2;base64,${readFileSync(new URL(`../fonts/${f}.woff2`, import.meta.url)).toString("base64")}`;
 
@@ -70,10 +70,7 @@ ${port(212, 92, "url(#plastic)")}${port(300, 64, "#24404a")}${port(388, 78, "#24
 <g>
   <rect x="146" y="290" width="308" height="250" rx="22" fill="#fff" fill-opacity=".96"/>
   <g font-family="GS" font-size="40" letter-spacing="3" fill="#0a4a6b">
-    <text x="221" y="364" text-anchor="middle">PR</text>
-    <path d="M261 335v18" stroke="#0a4a6b" stroke-width="5"/>
-    <path d="M261 349c0 0-8 10-8 15.500a8 8 0 0 0 16 0c0-5.500-8-15.500-8-15.500Z" fill="#2ba7bf"/>
-    <text x="339" y="364" text-anchor="middle">MARY</text>
+    <text x="300" y="364" text-anchor="middle">PRIMARY</text>
   </g>
   <text x="300" y="396" text-anchor="middle" font-family="SA" font-size="17" letter-spacing="7" fill="#0b6a94">IV BALI</text>
   <rect x="196" y="418" width="208" height="2" fill="#d5e6ec"/>
