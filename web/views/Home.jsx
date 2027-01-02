@@ -1,11 +1,14 @@
 import Areas from "@/components/Areas";
 import DripCard from "@/components/DripCard";
 import Gallery from "@/components/Gallery";
+import HeroCta from "@/components/HeroCta";
 import { CurrencySwitch, Money } from "@/components/Currency";
 import { Btn, Icon, Img, Stage, How, FaqSection, Final } from "@/components/ui";
 import C from "@/data/content.json";
-import { DRIPS, drip, lowest, msg, dripMsg, NIGHT, UBUD } from "@/lib/site";
+import { DRIPS, drip, dripMsg, NIGHT, UBUD } from "@/lib/site";
 
+const BASE = process.env.ASSET_BASE ?? "/";
+const FACTS = [["24 Hours", "Monday to Sunday"], ["Professional", "Doctors & nurses"], ["~45 min", "Arrival, South Bali"]];
 const TRUST = [["house-line", "A nurse at your door"], ["stethoscope", "Doctor on call"], ["package", "Sterile, single-use kits"], ["receipt", "Receipt for your insurer"], ["currency-circle-dollar", "Clear pricing"]];
 
 export const Extras = () => (
@@ -26,23 +29,17 @@ export const Pricing = ({ title = <>Choose your <em>drip</em></>, children }) =>
 
 export default function Home() {
   const bellyDrip = drip("bali-belly"), belly = bellyDrip.variants[0];
-  const trio = [drip("immune-booster"), bellyDrip, drip("hangover")];
   return (
     <>
       <section className="hero"><div className="wrap">
         <div className="copy">
           <h1>Fast IV Drip, <em>More Bali</em></h1>
           <p className="sub">Registered doctors and nurses bring your drip to your place. Chosen by travellers and expats from around the world.</p>
-          <div className="row"><Btn m={msg()} loc="hero" className="big">Book on WhatsApp</Btn><a className="txt" href="#drips">See prices</a></div>
-          <ul className="ticks">{["Health check before every drip", "Doctor on call for every visit", "Total confirmed before we come"].map((t) => <li key={t}><Icon n="check" />{t}</li>)}</ul>
+          <HeroCta />
         </div>
-        <div className="bags">
-          {trio.map((d) => (
-            <div className="bag" key={d.slug}>
-              <Stage d={d} loc="hero-bag" eager sizes="(max-width:980px) 34vw, 230px" />
-              <p><span>{d.name}</span><strong>{d.variants.length > 1 ? "From " : ""}<Money v={lowest(d)} /></strong></p>
-            </div>
-          ))}
+        <div className="shot">
+          <img src={`${BASE}images/hero-villa-v1-748.webp`} srcSet={`${BASE}images/hero-villa-v1-480.webp 480w, ${BASE}images/hero-villa-v1-748.webp 748w`} sizes="(max-width:980px) 92vw, 500px" width="748" height="935" alt="Guests relaxing on a villa sofa in Bali while their IV drips run" fetchPriority="high" />
+          <ul className="facts">{FACTS.map(([a, b]) => <li key={a}><strong>{a}</strong>{b}</li>)}</ul>
         </div>
       </div></section>
       <Pricing><Gallery /></Pricing>
