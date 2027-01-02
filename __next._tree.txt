@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/05dylm4bcv739.css","style"]
+:HL["/_next/static/chunks/2d0udtxudl_23.css","style"]
 :HC["/",""]
 :HL["/images/hero-villa-v1-748.webp","image",{"imageSrcSet":"/images/hero-villa-v1-480.webp 480w, /images/hero-villa-v1-748.webp 748w","imageSizes":"(max-width:980px) 92vw, 500px","fetchPriority":"high"}]
 :HL["/images/pasien/pasien-01.webp","image"]
@@ -9,4 +9,4 @@
 :HL["/images/pasien/pasien-06.webp","image"]
 :HL["/images/pasien/pasien-07.webp","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"2dZsC3462jQAmyiGl_VEk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ZQacthvvM5vFPFro78zOT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
