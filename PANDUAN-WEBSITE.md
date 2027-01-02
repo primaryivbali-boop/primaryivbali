@@ -23,7 +23,7 @@ Versi 5, 2 Januari 2027. Website dibuat dengan Next.js, bertema biru laut, denga
 
 Tujuannya satu ketukan dari mana saja ke WhatsApp. **Tidak ada form, kalkulator, atau "Plan your visit"** (permintaan pemilik).
 
-1. Hero: judul "Fast IV Drip, More Bali", kalimat pemilik, tombol **Book on WhatsApp**, tombol **See Drips & Prices**, tiga fakta (24 Hours, Professional doctors & nurses, sekitar 45 menit di selatan), dan foto milik pemilik.
+1. Hero: judul "Fast IV Drip, More Bali", kalimat pemilik, tombol **Book on WhatsApp**, tombol **See Drips & Prices**, tiga fakta (24 Hours, Professional doctors & nurses, 30 min tergantung lokasi dan lalu lintas), dan foto milik pemilik.
 2. Kartu drip langsung di bawah hero: gambar, harga, tombol Book on WhatsApp. Tautan kecil ke halaman detail.
 3. Pesan WhatsApp sudah menyebut paket.
 
@@ -107,7 +107,7 @@ Mata uang awal mengikuti bahasa atau zona waktu pengunjung, lalu pilihannya diin
 
 - Kotak merah "Go to a hospital instead" **dihapus atas permintaan pemilik**. Jangan dipasang lagi. Peringatan singkat di footer, peringatan metanol (Hangover), dan catatan demam atau dengue (Immune Booster) tetap ada.
 
-- FAQ beranda dan halaman `/faq/` memakai **tujuh pertanyaan dari pemilik, kata per kata** (`faq` di `web/data/content.json`). Jangan diubah tanpa permintaan. Waktu tiba "sekitar 45 menit di area selatan" berasal dari pemilik.
+- FAQ beranda dan halaman `/faq/` memakai **tujuh pertanyaan dari pemilik, ditambah satu soal bayar setelah treatment** (`faq` di `web/data/content.json`). Jangan diubah tanpa permintaan. Waktu tiba "sekitar 30 menit, tergantung lokasi dan lalu lintas" dan "bayar setelah treatment" berasal dari pemilik.
 
 ## 9. Yang masih ditunggu dari pemilik
 
